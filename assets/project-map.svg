@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+<title id="title">Engineering domains</title>
+<desc id="desc">A dark technical diagram connecting two independent product domains: business systems and mobile developer tooling.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#111820"/><stop offset="1" stop-color="#080b0f"/></linearGradient>
+  <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#263039" stroke-width="1"/></pattern>
+</defs>
+<rect width="1200" height="300" rx="18" fill="url(#bg)"/>
+<rect width="1200" height="300" rx="18" fill="url(#grid)" opacity=".7"/>
+<text x="54" y="52" fill="#7CFFB2" font-family="monospace" font-size="13" letter-spacing="3">ENGINEERING MAP / 02 ACTIVE SYSTEMS</text>
+<rect x="54" y="86" width="430" height="150" rx="12" fill="#111b22" stroke="#40504f"/>
+<rect x="716" y="86" width="430" height="150" rx="12" fill="#111b22" stroke="#40504f"/>
+<path d="M484 161H716" stroke="#7CFFB2" stroke-width="1.5" stroke-dasharray="5 7" opacity=".8"/>
+<circle cx="600" cy="161" r="7" fill="#7CFFB2"/>
+<text x="82" y="123" fill="#7CFFB2" font-family="monospace" font-size="12" letter-spacing="2">01 / BUSINESS SYSTEMS</text>
+<text x="82" y="164" fill="#F4F7FA" font-family="Arial,sans-serif" font-size="28" font-weight="700">NEXUS</text>
+<text x="82" y="194" fill="#A7B2BD" font-family="Arial,sans-serif" font-size="15">Multi-tenant operations · Data boundaries</text>
+<text x="744" y="123" fill="#7CFFB2" font-family="monospace" font-size="12" letter-spacing="2">02 / DEVELOPER TOOLING</text>
+<text x="744" y="164" fill="#F4F7FA" font-family="Arial,sans-serif" font-size="28" font-weight="700">POCKET DEV STUDIO</text>
+<text x="744" y="194" fill="#A7B2BD" font-family="Arial,sans-serif" font-size="15">Android workspace · Reviewed execution</text>
+<text x="54" y="270" fill="#71808D" font-family="monospace" font-size="12" letter-spacing="1.5">SHARED THEMES: ARCHITECTURE / CONTROL / VERIFICATION / MAINTAINABILITY</text>
+</svg>

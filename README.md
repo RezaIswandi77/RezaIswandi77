@@ -1,130 +1,99 @@
-<!--
-  Reza Iswandi — GitHub Profile
-  A concise engineering portfolio: shipped work, active builds, and technical direction.
--->
+<!-- Reza Iswandi | Independent Engineering Portfolio -->
 
 <div align="center">
+  <img src="assets/profile-header.svg" alt="Reza Iswandi — Independent Engineering" width="100%" />
 
-<img src="assets/profile-header.svg" alt="Reza Iswandi — Software Engineer and Independent Product Builder" width="100%" />
-
-# REZA ISWANDI
-
-### Software Engineer · Full-Stack Developer · Independent Product Builder
-
-Building practical software across web systems, Android tooling, and developer workflows.
-
-<br/>
-
-[![GitHub](https://img.shields.io/badge/GitHub-RezaIswandi77-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/RezaIswandi77)
-[![Nexus CI](https://github.com/RezaIswandi77/nexus-business-intelligence-/actions/workflows/quality.yml/badge.svg?branch=main)](https://github.com/RezaIswandi77/nexus-business-intelligence-/actions/workflows/quality.yml)
-[![Indonesia](https://img.shields.io/badge/Location-Indonesia-0A7B55?style=flat&logo=googlemaps&logoColor=white)](https://github.com/RezaIswandi77)
-
+  <p>
+    <strong>SOFTWARE ENGINEER · FULL-STACK DEVELOPER · INDEPENDENT PRODUCT BUILDER</strong>
+  </p>
+  <p>Designing, building, and validating useful software systems.</p>
+  <p>
+    <a href="https://github.com/RezaIswandi77">GitHub</a> ·
+    <a href="docs/ENGINEERING_PORTFOLIO.md">Engineering Portfolio</a> ·
+    <a href="https://github.com/RezaIswandi77?tab=repositories">All Repositories</a>
+  </p>
+  <img src="https://img.shields.io/badge/FOCUS-APPLICATION%20ENGINEERING-101820?style=flat-square&labelColor=101820&color=7CFFB2" alt="Focus: Application Engineering" />
+  <img src="https://img.shields.io/badge/BASE-INDONESIA-101820?style=flat-square&labelColor=101820&color=7CFFB2" alt="Based in Indonesia" />
 </div>
 
 ---
 
-## / PROFILE
+## 00 / Engineering profile
 
-I'm an independent developer focused on building useful products end-to-end. My work covers interface engineering, backend design, data modeling, authentication, and the practical details that make software usable.
+I'm an independent developer building software end-to-end, from interface and application logic to APIs, data models, authentication, and delivery workflows.
 
-I approach projects as systems: understand the problem, define boundaries, make trade-offs explicit, and validate the result rather than relying on appearances.
+My approach is practical and systems-oriented: define the problem, understand the boundaries, make trade-offs explicit, and verify behavior with code and tests. I value maintainability and useful outcomes over technology for its own sake.
 
-## / FEATURED PROJECTS
-
-> Want the technical breakdown? Read the [Engineering Portfolio](docs/ENGINEERING_PORTFOLIO.md) for project context, architecture decisions, current maturity, and next milestones.
-
+## 01 / Selected work
 
 <table>
-<tr>
-<td width="50%" valign="top">
-
-### [Nexus Business Intelligence](https://github.com/RezaIswandi77/nexus-business-intelligence-)
-
-**Sales operations · Business intelligence**
-
-A multi-tenant sales operations dashboard built around organization-scoped data and secure access.
-
-- Next.js 15 · React 19 · TypeScript
-- Supabase Auth · PostgreSQL
-- Row Level Security (RLS)
-- Leads, deals, pipeline tracking, audit events
-
-**Stage:** Active portfolio development
-
-</td>
-<td width="50%" valign="top">
-
-### [Pocket Dev Studio](https://github.com/RezaIswandi77/pocket-dev-studio.)
-
-**Android · Developer productivity**
-
-An offline-first native Android coding workspace designed around the constraints of mobile devices.
-
-- Kotlin · Jetpack Compose
-- File-based editing and project navigation
-- Termux command bridge with user confirmation
-- AI-assisted workflow with reviewable proposals
-
-**Stage:** Active development
-
-</td>
-</tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/RezaIswandi77/nexus-business-intelligence-">NEXUS</a></h3>
+      <p><strong>Business operations · Multi-tenant web application</strong></p>
+      <p>A sales operations workspace for organizing leads, deals, activities, and organization-scoped data.</p>
+      <p>
+        <code>Next.js 15</code> <code>React 19</code> <code>TypeScript</code><br/>
+        <code>Supabase Auth</code> <code>PostgreSQL</code> <code>RLS</code>
+      </p>
+      <p><strong>Engineering focus</strong><br/>Tenant boundaries, identity and authorization, auditability, and workflow quality.</p>
+      <p><sub>STATUS · Active development</sub></p>
+      <p><a href="https://github.com/RezaIswandi77/nexus-business-intelligence-/tree/main/docs">Architecture & decisions →</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/RezaIswandi77/pocket-dev-studio.">POCKET DEV STUDIO</a></h3>
+      <p><strong>Android · Mobile developer environment</strong></p>
+      <p>A native Android workspace exploring practical coding workflows on resource-constrained devices.</p>
+      <p>
+        <code>Kotlin</code> <code>Jetpack Compose</code><br/>
+        <code>Android SDK</code> <code>JUnit</code>
+      </p>
+      <p><strong>Engineering focus</strong><br/>Project navigation, bounded file operations, reviewed AI changes, and explicit command execution.</p>
+      <p><sub>STATUS · Active development</sub></p>
+      <p><a href="https://github.com/RezaIswandi77/pocket-dev-studio./tree/main/docs">Architecture & decisions →</a></p>
+    </td>
+  </tr>
 </table>
 
-### Private research & experiments
-
-I also explore personal Android assistant and launcher concepts, including **JARVIS Personal Android** and **Stark Launcher**. These are private experiments, not public portfolio deliverables.
-
-## / TECHNOLOGY
-
-<p>
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=black" alt="Supabase" />
-  <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin" />
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
-  <img src="https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white" alt="Prisma" />
+<p align="center">
+  <img src="assets/project-map.svg" alt="Project map showing the two engineering domains: business systems and mobile developer tooling" width="100%" />
 </p>
 
-<sub>Badges identify technologies used or actively explored; they are not proficiency ratings.</sub>
+More implementation details, trade-offs, maturity notes, and next milestones are documented in the **[Engineering Portfolio](docs/ENGINEERING_PORTFOLIO.md)**.
 
-## / ENGINEERING DOCUMENTATION
+## 02 / Technical toolkit
 
-- [Engineering Portfolio](docs/ENGINEERING_PORTFOLIO.md) — project case studies, architecture choices, maturity, and roadmap.
-- [Nexus Architecture](https://github.com/RezaIswandi77/nexus-business-intelligence-/blob/main/docs/ARCHITECTURE.md) — system boundaries, authentication flow, data domain, and security model.\n- [Architecture Decision Records](https://github.com/RezaIswandi77/nexus-business-intelligence-/tree/main/docs/decisions) — documented trade-offs for auditability and workspace access.
-
-## / ENGINEERING FOCUS
-
-| Area | Focus |
+| Domain | Technologies |
 |:--|:--|
-| Application engineering | Full-stack architecture, API design, authentication, authorization |
-| Data systems | Relational modeling, PostgreSQL, Supabase, Row Level Security |
-| Developer tools | Mobile-first workflows, code navigation, automation |
-| AI integration | Human-reviewed assistance, explicit permissions, controlled execution |
-| Quality | Type checking, linting, CI workflows, maintainable documentation |
+| Web application | TypeScript, JavaScript, React, Next.js, Node.js |
+| Backend & data | API design, PostgreSQL, Supabase, Prisma, relational modeling |
+| Android | Kotlin, Jetpack Compose, Java |
+| Quality & delivery | Git, GitHub Actions, linting, type checking, unit testing |
+| Interface engineering | Responsive UI, component systems, design systems |
 
-## / PRINCIPLES
+<sub>Technology list indicates hands-on use or active exploration; it is not a claim of equal proficiency in every tool.</sub>
 
-- **Systems over snippets** — understand how components, data, and failure modes connect.
-- **Useful over impressive** — prioritize working software and real constraints.
-- **Control by design** — make permissions and automation visible and deliberate.
-- **Evidence over claims** — distinguish experiments, active projects, and production software.
-- **Continuous iteration** — ship, inspect, learn, and improve.
+## 03 / Engineering principles
 
-## / CURRENT DIRECTION
+- **Boundaries before features** — define ownership, permissions, and failure domains early.
+- **Evidence before claims** — distinguish implemented behavior, tested behavior, and planned work.
+- **Human control matters** — make sensitive actions, automation, and AI-assisted changes reviewable.
+- **Constraints are design inputs** — account for device resources, operational realities, and user workflows.
+- **Small verified steps** — prefer testable improvements over large, opaque rewrites.
 
-Strengthening software architecture, backend engineering, Android development, and practical AI integration by building projects that solve concrete problems.
+## 04 / Current engineering direction
 
----
+Deepening application architecture, backend engineering, Android development, and controlled AI integration through projects with real implementation constraints.
+
+Current priorities:
+1. Improve modularity and test coverage in Pocket Dev Studio.
+2. Strengthen tenant-isolation and lifecycle tests in Nexus.
+3. Build reproducible quality checks and clearer engineering documentation.
+
+## 05 / Collaboration
+
+Open to thoughtful collaboration, code review, and technically challenging problems.
 
 <div align="center">
-
-**Open to thoughtful collaboration and technically challenging problems.**
-
-<sub>BUILD DELIBERATELY · LEARN CONTINUOUSLY · SHIP USEFUL THINGS</sub>
-
+  <sub>BUILD DELIBERATELY · VERIFY THE DETAILS · SHIP USEFUL SYSTEMS</sub>
 </div>
