@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+<title id="title">Reza Iswandi — Engineering</title>
+<desc id="desc">Dark graphite engineering portfolio header with a subtle technical grid and restrained mint accent.</desc>
+<defs>
+  <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+    <path d="M32 0H0V32" fill="none" stroke="#263039" stroke-width="1"/>
+  </pattern>
+  <linearGradient id="fade" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#111820"/>
+    <stop offset="1" stop-color="#080b0f"/>
+  </linearGradient>
+  <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#7CFFB2" stop-opacity="0"/>
+    <stop offset=".5" stop-color="#7CFFB2"/>
+    <stop offset="1" stop-color="#7CFFB2" stop-opacity="0"/>
+  </linearGradient>
+</defs>
+<rect width="1200" height="300" rx="18" fill="url(#fade)"/>
+<rect width="1200" height="300" rx="18" fill="url(#grid)" opacity=".72"/>
+<path d="M0 244H1200" stroke="#263039"/>
+<path d="M0 245H590" stroke="url(#line)" stroke-width="2"/>
+<rect x="72" y="54" width="5" height="164" rx="2.5" fill="#7CFFB2"/>
+<text x="104" y="111" fill="#7CFFB2" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" letter-spacing="4">INDEPENDENT ENGINEERING / 2026</text>
+<text x="100" y="168" fill="#F4F7FA" font-family="Arial, Helvetica, sans-serif" font-size="48" font-weight="700" letter-spacing="1">REZA ISWANDI</text>
+<text x="103" y="205" fill="#A7B2BD" font-family="Arial, Helvetica, sans-serif" font-size="19" letter-spacing="1">SOFTWARE ENGINEER  ·  FULL-STACK DEVELOPER  ·  PRODUCT BUILDER</text>
+<g transform="translate(930 76)" fill="none" stroke="#7CFFB2" stroke-width="1.5" opacity=".82">
+  <path d="M0 32h38l20-20h60"/>
+  <path d="M0 66h64l18 18h74"/>
+  <path d="M0 100h42l22-22h44"/>
+  <circle cx="38" cy="32" r="4" fill="#7CFFB2"/>
+  <circle cx="64" cy="66" r="4" fill="#7CFFB2"/>
+  <circle cx="42" cy="100" r="4" fill="#7CFFB2"/>
+  <circle cx="118" cy="12" r="4" fill="#7CFFB2"/>
+  <circle cx="156" cy="84" r="4" fill="#7CFFB2"/>
+  <circle cx="108" cy="78" r="4" fill="#7CFFB2"/>
+</g>
+<text x="104" y="274" fill="#71808D" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" letter-spacing="2">BUILD DELIBERATELY  /  SHIP USEFUL SYSTEMS</text>
+<text x="1118" y="274" fill="#71808D" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" text-anchor="end">ID · 001</text>
+</svg>
