@@ -12,19 +12,7 @@ The project explores a mobile-first developer workspace rather than attempting t
 
 ## 2. System outline
 
-```mermaid
-flowchart TB
-    DEV[Developer] --> UI[Android app / Compose]
-    UI --> LOCAL[Local project inspection]
-    LOCAL --> BOUNDS[Bounded scan and context]
-    UI --> REVIEW[Review proposed changes]
-    REVIEW --> FILES[Storage Access Framework]
-    UI --> PROMPT[Editable AI request]
-    PROMPT -->|Explicit send| PROVIDER[Configured AI provider]
-    PROVIDER -->|Untrusted proposal| REVIEW
-    UI --> CMD[Command editor]
-    CMD -->|User confirmation| TERMUX[Optional Termux environment]
-```
+![Pocket Dev Studio conceptual workflow architecture](../../assets/architecture/pocket-dev-studio.svg)
 
 This is a conceptual workflow map based on the project's documented design. It is not a guarantee of identical behavior across Android versions or storage providers.
 

@@ -12,18 +12,7 @@ The engineering problem is therefore not only CRUD functionality. It includes id
 
 ## 2. System outline
 
-```mermaid
-flowchart TB
-    U[Authenticated user] --> APP[Next.js application]
-    APP --> AUTH[Supabase Auth]
-    APP --> DB[(PostgreSQL)]
-    AUTH --> APP
-    DB --> RLS[Row Level Security]
-    DB --> AUDIT[Audit triggers]
-    APP --> EDGE[Invitation Edge Function]
-    EDGE --> AUTH
-    EDGE --> DB
-```
+![Nexus conceptual architecture](../../assets/architecture/nexus.svg)
 
 The diagram is a conceptual view of the documented boundaries, not a deployment topology or a claim that every request follows an identical path.
 
