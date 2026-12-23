@@ -38,7 +38,7 @@ My approach is practical and systems-oriented: define the problem, understand th
       </p>
       <p><strong>Engineering focus</strong><br/>Tenant boundaries, identity and authorization, auditability, and workflow quality.</p>
       <p><sub>STATUS · Active development</sub></p>
-      <p><a href="https://github.com/RezaIswandi77/nexus-business-intelligence-/tree/main/docs">Architecture & decisions →</a></p>
+      <p><a href="docs/projects/nexus-business-intelligence.md">Read engineering case study →</a><br/><a href="https://github.com/RezaIswandi77/nexus-business-intelligence-/tree/main/docs">Architecture & decisions →</a></p>
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/RezaIswandi77/pocket-dev-studio.">POCKET DEV STUDIO</a></h3>
@@ -50,7 +50,7 @@ My approach is practical and systems-oriented: define the problem, understand th
       </p>
       <p><strong>Engineering focus</strong><br/>Project navigation, bounded file operations, reviewed AI changes, and explicit command execution.</p>
       <p><sub>STATUS · Active development</sub></p>
-      <p><a href="https://github.com/RezaIswandi77/pocket-dev-studio./tree/main/docs">Architecture & decisions →</a></p>
+      <p><a href="docs/projects/pocket-dev-studio.md">Read engineering case study →</a><br/><a href="https://github.com/RezaIswandi77/pocket-dev-studio./tree/main/docs">Architecture & decisions →</a></p>
     </td>
   </tr>
 </table>
