@@ -6,8 +6,8 @@
 
 | Project | Domain | Focus | Current maturity |
 |---|---|---|---|
-| [Nexus Business Intelligence](projects/nexus-business-intelligence.md) | Business systems | Multi-tenant access, auditability, workspace governance | Active development |
 | [Pocket Dev Studio](projects/pocket-dev-studio.md) | Android developer tooling | Bounded local workflows, reviewed AI changes, deliberate execution | Active development |
+| [Nexus Business Intelligence](projects/nexus-business-intelligence.md) | Business systems | Multi-tenant access, auditability, workspace governance | Active development |
 
 ## Engineering themes
 
