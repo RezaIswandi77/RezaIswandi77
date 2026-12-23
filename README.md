@@ -5,6 +5,8 @@
 
 <div align="center">
 
+<img src="assets/profile-header.svg" alt="Reza Iswandi — Software Engineer and Independent Product Builder" width="100%" />
+
 # REZA ISWANDI
 
 ### Software Engineer · Full-Stack Developer · Independent Product Builder
