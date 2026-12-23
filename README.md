@@ -18,10 +18,14 @@
     <a href="https://github.com/RezaIswandi77?tab=repositories">All repositories</a>
   </p>
 
+  <p><strong>TECHNICAL CAPABILITIES</strong></p>
   <p>
-    <img src="https://img.shields.io/badge/FOCUS-SOFTWARE%20ENGINEERING-101820?style=for-the-badge&labelColor=101820&color=7CFFB2" alt="Focus: Software Engineering" />
-    <img src="https://img.shields.io/badge/SCOPE-FULL--STACK%20DEVELOPMENT-101820?style=for-the-badge&labelColor=101820&color=7CFFB2" alt="Scope: Full-stack development" />
-    <img src="https://img.shields.io/badge/WORKFLOW-END--TO--END%20DELIVERY-101820?style=for-the-badge&labelColor=101820&color=7CFFB2" alt="Workflow: End-to-end delivery" />
+    <img src="https://img.shields.io/badge/KOTLIN-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin" />
+    <img src="https://img.shields.io/badge/TYPESCRIPT-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+    <img src="https://img.shields.io/badge/REACT-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
+    <img src="https://img.shields.io/badge/NEXT.JS-111111?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
+    <img src="https://img.shields.io/badge/NODE.JS-215732?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
+    <img src="https://img.shields.io/badge/POSTGRESQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
   </p>
   <p>
     <a href="https://github.com/RezaIswandi77/pocket-dev-studio./actions/workflows/android.yml"><img src="https://github.com/RezaIswandi77/pocket-dev-studio./actions/workflows/android.yml/badge.svg" alt="Pocket Dev Studio Android CI" /></a>
