@@ -32,7 +32,7 @@
 ---
 
 <p align="center">
-  <img src="assets/engineering-loop.svg" alt="Engineering loop: design, build, verify, iterate" width="100%" />
+  <img src="assets/pocket-dev-studio-showcase.svg" alt="Pocket Dev Studio: project inspection, reviewed AI proposals, and developer-controlled execution" width="100%" />
 </p>
 
 ## 00 / Engineering profile
