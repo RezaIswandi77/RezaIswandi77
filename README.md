@@ -18,12 +18,22 @@
     <a href="https://github.com/RezaIswandi77?tab=repositories">All repositories</a>
   </p>
 
-  <img src="https://img.shields.io/badge/FOCUS-APPLICATION%20ENGINEERING-101820?style=flat-square&labelColor=101820&color=7CFFB2" alt="Focus: Application Engineering" />
-  <img src="https://img.shields.io/badge/BUILDING-POCKET%20DEV%20STUDIO-101820?style=flat-square&labelColor=101820&color=7CFFB2" alt="Building Pocket Dev Studio" />
-  <img src="https://img.shields.io/badge/BASE-INDONESIA-101820?style=flat-square&labelColor=101820&color=7CFFB2" alt="Based in Indonesia" />
+  <p>
+    <img src="https://img.shields.io/badge/FOCUS-APPLICATION%20ENGINEERING-101820?style=for-the-badge&labelColor=101820&color=7CFFB2" alt="Focus: Application Engineering" />
+    <img src="https://img.shields.io/badge/BUILDING-POCKET%20DEV%20STUDIO-101820?style=for-the-badge&labelColor=101820&color=7CFFB2" alt="Building Pocket Dev Studio" />
+    <img src="https://img.shields.io/badge/BASE-INDONESIA-101820?style=for-the-badge&labelColor=101820&color=7CFFB2" alt="Based in Indonesia" />
+  </p>
+  <p>
+    <a href="https://github.com/RezaIswandi77/pocket-dev-studio./actions/workflows/android.yml"><img src="https://github.com/RezaIswandi77/pocket-dev-studio./actions/workflows/android.yml/badge.svg" alt="Pocket Dev Studio Android CI" /></a>
+    <a href="https://github.com/RezaIswandi77/nexus-business-intelligence-/actions/workflows/quality.yml"><img src="https://github.com/RezaIswandi77/nexus-business-intelligence-/actions/workflows/quality.yml/badge.svg" alt="Nexus quality checks" /></a>
+  </p>
 </div>
 
 ---
+
+<p align="center">
+  <img src="assets/engineering-loop.svg" alt="Engineering loop: design, build, verify, iterate" width="100%" />
+</p>
 
 ## 00 / Engineering profile
 
@@ -94,6 +104,16 @@ Evidence matters more than decorative activity counters. These are specific work
 <a id="technical-toolkit"></a>
 
 ## 03 / Technical toolkit
+
+<div align="center">
+  <p><strong>CORE APPLICATION STACK</strong></p>
+  <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" alt="Kotlin" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/Next.js-111111?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" />
+  <img src="https://img.shields.io/badge/Node.js-215732?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+</div>
 
 | Domain | Technologies |
 |:--|:--|
