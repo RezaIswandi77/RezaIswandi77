@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="430" viewBox="0 0 1200 430" role="img" aria-labelledby="title desc">
+  <title id="title">Pocket Dev Studio — mobile development workspace</title>
+  <desc id="desc">A product overview showing a Kotlin Android workspace with project inspection, bounded context, reviewed AI changes, and developer-controlled terminal execution.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#101820"/><stop offset="1" stop-color="#182832"/></linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#7CFFB2"/><stop offset="1" stop-color="#54D6C7"/></linearGradient>
+  </defs>
+  <rect width="1200" height="430" rx="22" fill="url(#bg)"/>
+  <g opacity=".13" stroke="#9DB4B0" stroke-width="1"><path d="M0 70H1200M0 140H1200M0 210H1200M0 280H1200M0 350H1200"/><path d="M80 0V430M160 0V430M240 0V430M320 0V430M400 0V430M480 0V430M560 0V430M640 0V430M720 0V430M800 0V430M880 0V430M960 0V430M1040 0V430M1120 0V430"/></g>
+  <rect x="58" y="54" width="7" height="92" rx="3.5" fill="url(#accent)"/>
+  <text x="88" y="78" fill="#7CFFB2" font-family="monospace" font-size="16" letter-spacing="3">01 / FEATURED PROJECT</text>
+  <text x="88" y="133" fill="#F3F7F5" font-family="Arial, sans-serif" font-size="43" font-weight="700">POCKET DEV STUDIO</text>
+  <text x="90" y="170" fill="#B8C9C5" font-family="Arial, sans-serif" font-size="20">A development workspace that fits in your pocket.</text>
+  <g transform="translate(88 220)">
+    <rect width="245" height="116" rx="12" fill="#1E3039" stroke="#45605D"/>
+    <text x="20" y="34" fill="#7CFFB2" font-family="monospace" font-size="13">01 / INSPECT</text>
+    <text x="20" y="66" fill="#F3F7F5" font-family="Arial, sans-serif" font-size="19" font-weight="700">Project context</text>
+    <text x="20" y="91" fill="#B8C9C5" font-family="Arial, sans-serif" font-size="13">Bounded, read-oriented scan</text>
+    <path d="M250 58h26m-7 -7 7 7 -7 7" fill="none" stroke="#7CFFB2" stroke-width="2"/>
+    <rect x="285" width="245" height="116" rx="12" fill="#1E3039" stroke="#45605D"/>
+    <text x="305" y="34" fill="#7CFFB2" font-family="monospace" font-size="13">02 / REVIEW</text>
+    <text x="305" y="66" fill="#F3F7F5" font-family="Arial, sans-serif" font-size="19" font-weight="700">AI proposals</text>
+    <text x="305" y="91" fill="#B8C9C5" font-family="Arial, sans-serif" font-size="13">Diff preview before approval</text>
+    <path d="M535 58h26m-7 -7 7 7 -7 7" fill="none" stroke="#7CFFB2" stroke-width="2"/>
+    <rect x="570" width="245" height="116" rx="12" fill="#1E3039" stroke="#45605D"/>
+    <text x="590" y="34" fill="#7CFFB2" font-family="monospace" font-size="13">03 / EXECUTE</text>
+    <text x="590" y="66" fill="#F3F7F5" font-family="Arial, sans-serif" font-size="19" font-weight="700">Developer control</text>
+    <text x="590" y="91" fill="#B8C9C5" font-family="Arial, sans-serif" font-size="13">Explicit terminal commands</text>
+  </g>
+  <g transform="translate(960 70)">
+    <rect width="180" height="270" rx="24" fill="#0A1116" stroke="#648078" stroke-width="2"/>
+    <rect x="12" y="28" width="156" height="214" rx="12" fill="#17252D"/>
+    <rect x="25" y="43" width="130" height="24" rx="5" fill="#263B43"/>
+    <circle cx="36" cy="55" r="3" fill="#7CFFB2"/><path d="M48 55h58" stroke="#B8C9C5" stroke-width="3" stroke-linecap="round"/>
+    <path d="M27 88h70M27 104h112M27 120h92M27 145h112M27 161h76M27 186h112" stroke="#56736E" stroke-width="4" stroke-linecap="round"/>
+    <path d="M27 88h28M27 120h42M27 161h22" stroke="#7CFFB2" stroke-width="4" stroke-linecap="round"/>
+    <rect x="67" y="251" width="46" height="4" rx="2" fill="#648078"/>
+  </g>
+  <text x="88" y="385" fill="#B8C9C5" font-family="monospace" font-size="14" letter-spacing="1">KOTLIN  ·  JETPACK COMPOSE  ·  ANDROID</text>
+  <text x="1110" y="385" fill="#7CFFB2" font-family="monospace" font-size="13" text-anchor="end">ACTIVE DEVELOPMENT</text>
+</svg>
