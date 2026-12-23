@@ -29,6 +29,9 @@ I approach projects as systems: understand the problem, define boundaries, make 
 
 ## / FEATURED PROJECTS
 
+> Want the technical breakdown? Read the [Engineering Portfolio](docs/ENGINEERING_PORTFOLIO.md) for project context, architecture decisions, current maturity, and next milestones.
+
+
 <table>
 <tr>
 <td width="50%" valign="top">
@@ -86,6 +89,11 @@ I also explore personal Android assistant and launcher concepts, including **JAR
 </p>
 
 <sub>Badges identify technologies used or actively explored; they are not proficiency ratings.</sub>
+
+## / ENGINEERING DOCUMENTATION
+
+- [Engineering Portfolio](docs/ENGINEERING_PORTFOLIO.md) — project case studies, architecture choices, maturity, and roadmap.
+- [Nexus Architecture](https://github.com/RezaIswandi77/nexus-business-intelligence-/blob/main/docs/ARCHITECTURE.md) — system boundaries, authentication flow, data domain, and security model.
 
 ## / ENGINEERING FOCUS
 
