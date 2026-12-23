@@ -63,6 +63,9 @@ A phone is a constrained development environment: memory, storage, input ergonom
 
 #### Design principles
 
+See [ADR 0001: Bounded Context and Human-Approved File Changes](https://github.com/RezaIswandi77/pocket-dev-studio./blob/main/docs/decisions/0001-bounded-context-and-reviewed-execution.md) for the implemented resource limits, explicit AI transmission, reviewed file replacement, Termux execution boundaries, and outstanding verification work.
+
+
 1. **Mobile-first constraints.** Keep workflows practical for limited screen space and device resources.
 2. **Explicit execution.** Commands and potentially destructive operations should require clear user intent.
 3. **Human review.** AI-generated changes should be inspectable before they are applied.
