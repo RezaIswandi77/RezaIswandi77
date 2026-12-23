@@ -23,6 +23,9 @@ Small and growing sales teams need a shared view of organizations, customers, le
 
 #### Architectural decisions
 
+See [ADR 0001: Audit Trail and Workspace Governance](https://github.com/RezaIswandi77/nexus-business-intelligence-/blob/main/docs/decisions/0001-audit-trail-and-workspace-governance.md) for the implemented database audit triggers, membership governance, invitation lifecycle, trade-offs, and remaining security-test requirements.
+
+
 1. **Enforce tenant boundaries in the database.** UI filtering is not a security boundary. RLS policies should determine which rows a signed-in user can access.
 2. **Keep identity and authorization distinct.** Authentication establishes who the user is; organization membership determines the scope of their access.
 3. **Treat auditability as a domain concern.** Selected data changes should be traceable rather than relying exclusively on application logs.
