@@ -51,7 +51,7 @@ My approach is practical and systems-oriented: define the problem, understand th
       </p>
       <p><strong>Engineering focus</strong><br/>Project navigation, bounded file operations, reviewed AI changes, and explicit command execution.</p>
       <p><sub>STATUS · Active development</sub></p>
-      <p><a href="docs/projects/pocket-dev-studio.md">Read engineering case study →</a><br/><a href="https://github.com/RezaIswandi77/pocket-dev-studio./tree/main/docs">Architecture & decisions →</a></p>
+      <p><a href="docs/projects/pocket-dev-studio.md">Read engineering case study →</a><br/><a href="https://github.com/RezaIswandi77/pocket-dev-studio./blob/main/assets/system-architecture.svg">System architecture map →</a><br/><a href="https://github.com/RezaIswandi77/pocket-dev-studio./blob/main/assets/ai-change-lifecycle.svg">AI change lifecycle →</a><br/><a href="https://github.com/RezaIswandi77/pocket-dev-studio./tree/main/docs">Architecture & decisions →</a></p>
     </td>
   </tr>
 </table>
