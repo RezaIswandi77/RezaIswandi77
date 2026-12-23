@@ -19,15 +19,9 @@
   </p>
 
   <p>
-    <img src="https://img.shields.io/badge/FOCUS-APPLICATION%20ENGINEERING-101820?style=for-the-badge&labelColor=101820&color=7CFFB2" alt="Focus: Application Engineering" />
-    <img src="https://img.shields.io/badge/BUILDING-POCKET%20DEV%20STUDIO-101820?style=for-the-badge&labelColor=101820&color=7CFFB2" alt="Building Pocket Dev Studio" />
-    <img src="https://img.shields.io/badge/BASE-INDONESIA-101820?style=for-the-badge&labelColor=101820&color=7CFFB2" alt="Based in Indonesia" />
-  </p>
-  <p>
-    <img src="https://img.shields.io/badge/ENGINEERING-FULL--STACK-263238?style=flat-square&logo=github&logoColor=white" alt="Full-stack engineering" />
-    <img src="https://img.shields.io/badge/PLATFORM-ANDROID-3DDC84?style=flat-square&logo=android&logoColor=101820" alt="Android platform" />
-    <img src="https://img.shields.io/badge/PLATFORM-WEB%20APPLICATIONS-3178C6?style=flat-square&logo=googlechrome&logoColor=white" alt="Web applications" />
-    <img src="https://img.shields.io/badge/APPROACH-INDEPENDENT%20BUILDER-7CFFB2?style=flat-square&logo=opensourceinitiative&logoColor=101820" alt="Independent product builder" />
+    <img src="https://img.shields.io/badge/FOCUS-SOFTWARE%20ENGINEERING-101820?style=for-the-badge&labelColor=101820&color=7CFFB2" alt="Focus: Software Engineering" />
+    <img src="https://img.shields.io/badge/SCOPE-FULL--STACK%20DEVELOPMENT-101820?style=for-the-badge&labelColor=101820&color=7CFFB2" alt="Scope: Full-stack development" />
+    <img src="https://img.shields.io/badge/WORKFLOW-END--TO--END%20DELIVERY-101820?style=for-the-badge&labelColor=101820&color=7CFFB2" alt="Workflow: End-to-end delivery" />
   </p>
   <p>
     <a href="https://github.com/RezaIswandi77/pocket-dev-studio./actions/workflows/android.yml"><img src="https://github.com/RezaIswandi77/pocket-dev-studio./actions/workflows/android.yml/badge.svg" alt="Pocket Dev Studio Android CI" /></a>
