@@ -13,7 +13,7 @@ Building practical software across web systems, Android tooling, and developer w
 
 <br/>
 
-[![GitHub](https://img.shields.io/badge/GitHub-RezaIswandi77-181717?style=for-the-badge&logo=github)](https://github.com/RezaIswandi77)
+[![GitHub](https://img.shields.io/badge/GitHub-RezaIswandi77-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/RezaIswandi77)
 [![Nexus CI](https://github.com/RezaIswandi77/nexus-business-intelligence-/actions/workflows/quality.yml/badge.svg?branch=main)](https://github.com/RezaIswandi77/nexus-business-intelligence-/actions/workflows/quality.yml)
 [![Indonesia](https://img.shields.io/badge/Location-Indonesia-0A7B55?style=flat&logo=googlemaps&logoColor=white)](https://github.com/RezaIswandi77)
 
@@ -93,7 +93,7 @@ I also explore personal Android assistant and launcher concepts, including **JAR
 ## / ENGINEERING DOCUMENTATION
 
 - [Engineering Portfolio](docs/ENGINEERING_PORTFOLIO.md) — project case studies, architecture choices, maturity, and roadmap.
-- [Nexus Architecture](https://github.com/RezaIswandi77/nexus-business-intelligence-/blob/main/docs/ARCHITECTURE.md) — system boundaries, authentication flow, data domain, and security model.
+- [Nexus Architecture](https://github.com/RezaIswandi77/nexus-business-intelligence-/blob/main/docs/ARCHITECTURE.md) — system boundaries, authentication flow, data domain, and security model.\n- [Architecture Decision Records](https://github.com/RezaIswandi77/nexus-business-intelligence-/tree/main/docs/decisions) — documented trade-offs for auditability and workspace access.
 
 ## / ENGINEERING FOCUS
 
