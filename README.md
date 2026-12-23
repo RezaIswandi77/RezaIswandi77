@@ -35,10 +35,6 @@
 
 ---
 
-<p align="center">
-  <img src="assets/pocket-dev-studio-showcase.svg" alt="Pocket Dev Studio: project inspection, reviewed AI proposals, and developer-controlled execution" width="100%" />
-</p>
-
 ## 00 / Engineering profile
 
 I'm an independent developer building software end-to-end: interfaces, application logic, APIs, data models, authentication, and delivery workflows.
@@ -79,9 +75,6 @@ I approach engineering as a systems problem. I define boundaries, make trade-off
   </tr>
 </table>
 
-<p align="center">
-  <img src="assets/project-map.svg" alt="Project map showing business systems and mobile developer tooling" width="100%" />
-</p>
 
 <a id="engineering-evidence"></a>
 
