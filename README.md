@@ -31,6 +31,8 @@ I'm an independent developer building software end-to-end: interfaces, applicati
 
 I approach engineering as a systems problem. I define boundaries, make trade-offs explicit, account for operational constraints, and verify behavior with code and tests. I value maintainability and useful outcomes over technology for its own sake.
 
+<a id="selected-work"></a>
+
 ## 01 / Selected work
 
 <table>
@@ -67,6 +69,8 @@ I approach engineering as a systems problem. I define boundaries, make trade-off
   <img src="assets/project-map.svg" alt="Project map showing business systems and mobile developer tooling" width="100%" />
 </p>
 
+<a id="engineering-evidence"></a>
+
 ## 02 / Engineering evidence
 
 Evidence matters more than decorative activity counters. These are specific workflow results with documented scope and limitations.
@@ -86,6 +90,8 @@ Evidence matters more than decorative activity counters. These are specific work
     <li>Workflow results are dated evidence snapshots, not permanent guarantees about the current default branch.</li>
   </ul>
 </details>
+
+<a id="technical-toolkit"></a>
 
 ## 03 / Technical toolkit
 
