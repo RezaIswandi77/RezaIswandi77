@@ -24,6 +24,10 @@
     <img src="https://img.shields.io/badge/WORKFLOW-END--TO--END%20DELIVERY-101820?style=for-the-badge&labelColor=101820&color=7CFFB2" alt="Workflow: End-to-end delivery" />
   </p>
   <p>
+    <img src="https://img.shields.io/github/followers/RezaIswandi77?label=FOLLOWERS&style=for-the-badge&logo=github&labelColor=101820&color=7CFFB2" alt="GitHub followers" />
+    <img src="https://komarev.com/ghpvc/?username=RezaIswandi77&label=PROFILE%20VIEWS&color=7CFFB2&style=for-the-badge" alt="Profile views" />
+  </p>
+  <p>
     <a href="https://github.com/RezaIswandi77/pocket-dev-studio./actions/workflows/android.yml"><img src="https://github.com/RezaIswandi77/pocket-dev-studio./actions/workflows/android.yml/badge.svg" alt="Pocket Dev Studio Android CI" /></a>
     <a href="https://github.com/RezaIswandi77/nexus-business-intelligence-/actions/workflows/quality.yml"><img src="https://github.com/RezaIswandi77/nexus-business-intelligence-/actions/workflows/quality.yml/badge.svg" alt="Nexus quality checks" /></a>
   </p>
