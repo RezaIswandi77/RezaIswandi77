@@ -10,6 +10,7 @@
   <p>
     <a href="https://github.com/RezaIswandi77">GitHub</a> ·
     <a href="docs/ENGINEERING_PORTFOLIO.md">Engineering Portfolio</a> ·
+    <a href="docs/QUALITY_EVIDENCE.md">CI & Quality Evidence</a> ·
     <a href="https://github.com/RezaIswandi77?tab=repositories">All Repositories</a>
   </p>
   <img src="https://img.shields.io/badge/FOCUS-APPLICATION%20ENGINEERING-101820?style=flat-square&labelColor=101820&color=7CFFB2" alt="Focus: Application Engineering" />

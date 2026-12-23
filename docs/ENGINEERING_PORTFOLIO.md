@@ -17,6 +17,10 @@
 - **Maintainability** — document architecture and keep workflows reproducible.
 - **Evidence-based maturity** — distinguish implemented behavior from tested behavior and future plans.
 
+## Verification record
+
+See [Quality Evidence](QUALITY_EVIDENCE.md) for dated CI runs, source commit references, verified workflow steps, and explicit limits of what those checks prove.
+
 ## How to evaluate this portfolio
 
 Review the linked source repositories, commit history, architecture decision records, and automated checks. These case studies summarize design intent and documented implementation; they are not substitutes for source review or independent verification.

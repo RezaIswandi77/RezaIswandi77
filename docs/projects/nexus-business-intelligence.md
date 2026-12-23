@@ -47,7 +47,9 @@ The database function `manage_workspace_member(...)` centralizes role changes an
 
 ## 5. Verification status
 
-The repository contains migrations and an accepted architecture decision record describing these controls. Automated security coverage remains a required milestone.
+**Validated workflow snapshot:** [Lint and type-check run #51436816034](https://github.com/RezaIswandi77/nexus-business-intelligence-/actions/runs/51436816034), for source commit [`86674f2b`](https://github.com/RezaIswandi77/nexus-business-intelligence-/commit/86674f2b887152f55fb3e54b09469669cb4ca40d), completed successfully on 2026-12-23.
+
+The workflow passed dependency installation, dependency vulnerability reporting, ESLint, and TypeScript checking. It does not run database integration tests or establish PostgreSQL RLS correctness. See [full quality evidence](../QUALITY_EVIDENCE.md).
 
 Priority verification cases:
 

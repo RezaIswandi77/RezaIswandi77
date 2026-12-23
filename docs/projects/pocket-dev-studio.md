@@ -60,7 +60,11 @@ Termux is optional and separately installed. The app prepares command text for i
 
 ## 6. Verification status
 
-The repository has a documented architecture direction and automated unit-test/build workflow. Further verification is required for:
+**Validated workflow snapshot:** [Android build run #51442315484](https://github.com/RezaIswandi77/pocket-dev-studio./actions/runs/51442315484), for source commit [`1b5d1aab`](https://github.com/RezaIswandi77/pocket-dev-studio./commit/1b5d1aab25b6a54881f8437d584fa8e0c07f5538), completed successfully on 2026-12-23.
+
+The workflow passed manifest validation, the configured `testDebugUnitTest` task, `assembleDebug`, and debug APK artifact upload. This is CI evidence for that commit—not proof of complete feature correctness, device compatibility, release signing, or production readiness. See [full quality evidence](../QUALITY_EVIDENCE.md).
+
+Further verification is required for:
 
 1. Scan limits, exclusions, and unsafe path handling.
 2. Storage Access Framework behavior across providers.
@@ -69,7 +73,7 @@ The repository has a documented architecture direction and automated unit-test/b
 5. Termux cancellation, permission denial, and result delivery.
 6. End-to-end behavior on a low-memory Android device.
 
-**Maturity:** Active development. A passing build does not establish complete feature correctness or release readiness.
+**Maturity:** Active development.
 
 ## 7. Next milestones
 
