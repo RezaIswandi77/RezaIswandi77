@@ -57,7 +57,7 @@ I approach engineering as a systems problem. I define boundaries, make trade-off
       <p>
         <a href="https://github.com/RezaIswandi77/pocket-dev-studio/blob/main/assets/system-architecture.svg">System map ↗</a><br/>
         <a href="https://github.com/RezaIswandi77/pocket-dev-studio/blob/main/assets/ai-change-lifecycle.svg">AI change lifecycle ↗</a><br/>
-        <a href="docs/projects/pocket-dev-studiomd">Engineering case study →</a>
+        <a href="docs/projects/pocket-dev-studio.md">Engineering case study →</a>
       </p>
     </td>
     <td width="50%" valign="top">
