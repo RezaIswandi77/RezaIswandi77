@@ -2,7 +2,7 @@
 
 > A native Android coding workspace exploring developer workflows under mobile hardware and platform constraints.
 
-[Repository](https://github.com/RezaIswandi77/pocket-dev-studio.) · [Architecture decisions](https://github.com/RezaIswandi77/pocket-dev-studio./tree/main/docs/decisions)
+[Repository](https://github.com/RezaIswandi77/pocket-dev-studio) · [Architecture decisions](https://github.com/RezaIswandi77/pocket-dev-studio/tree/main/docs/decisions)
 
 ## 1. Problem framing
 
@@ -60,7 +60,7 @@ Termux is optional and separately installed. The app prepares command text for i
 
 ## 6. Verification status
 
-**Validated workflow snapshot:** [Android build run #51442315484](https://github.com/RezaIswandi77/pocket-dev-studio./actions/runs/51442315484), for source commit [`1b5d1aab`](https://github.com/RezaIswandi77/pocket-dev-studio./commit/1b5d1aab25b6a54881f8437d584fa8e0c07f5538), completed successfully on 2026-12-23.
+**Validated workflow snapshot:** [Android build run #51442315484](https://github.com/RezaIswandi77/pocket-dev-studio/actions/runs/51442315484), for source commit [`1b5d1aab`](https://github.com/RezaIswandi77/pocket-dev-studio/commit/1b5d1aab25b6a54881f8437d584fa8e0c07f5538), completed successfully on 2026-12-23.
 
 The workflow passed manifest validation, the configured `testDebugUnitTest` task, `assembleDebug`, and debug APK artifact upload. This is CI evidence for that commit—not proof of complete feature correctness, device compatibility, release signing, or production readiness. See [full quality evidence](../QUALITY_EVIDENCE.md).
 
