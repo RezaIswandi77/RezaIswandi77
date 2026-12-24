@@ -28,8 +28,8 @@
     <img src="https://img.shields.io/badge/POSTGRESQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
   </p>
   <p>
-    <a href="https://github.com/RezaIswandi77/pocket-dev-studio./actions/workflows/android.yml"><img src="https://github.com/RezaIswandi77/pocket-dev-studio./actions/workflows/android.yml/badge.svg" alt="Pocket Dev Studio Android CI" /></a>
-    <a href="https://github.com/RezaIswandi77/nexus-business-intelligence-/actions/workflows/quality.yml"><img src="https://github.com/RezaIswandi77/nexus-business-intelligence-/actions/workflows/quality.yml/badge.svg" alt="Nexus quality checks" /></a>
+    <a href="https://github.com/RezaIswandi77/pocket-dev-studio/actions/workflows/android.yml"><img src="https://github.com/RezaIswandi77/pocket-dev-studio/actions/workflows/android.yml/badge.svg" alt="Pocket Dev Studio Android CI" /></a>
+    <a href="https://github.com/RezaIswandi77/nexus-business-intelligence/actions/workflows/quality.yml"><img src="https://github.com/RezaIswandi77/nexus-business-intelligence/actions/workflows/quality.yml/badge.svg" alt="Nexus quality checks" /></a>
   </p>
 </div>
 
@@ -48,20 +48,20 @@ I approach engineering as a systems problem. I define boundaries, make trade-off
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/RezaIswandi77/pocket-dev-studio.">01 — POCKET DEV STUDIO</a></h3>
+      <h3><a href="https://github.com/RezaIswandi77/pocket-dev-studio">01 — POCKET DEV STUDIO</a></h3>
       <p><strong>Android · Mobile developer environment</strong></p>
       <p>A native Android workspace exploring practical coding workflows on resource-constrained devices, with a controlled path from project inspection to AI-assisted changes.</p>
       <p><code>Kotlin</code> <code>Jetpack Compose</code> <code>Android SDK</code> <code>JUnit</code></p>
       <p><strong>Engineering focus</strong><br/>Project navigation, bounded file operations, reviewed AI changes, and explicit command execution.</p>
       <p><sub>STATUS · Active development</sub></p>
       <p>
-        <a href="https://github.com/RezaIswandi77/pocket-dev-studio./blob/main/assets/system-architecture.svg">System map ↗</a><br/>
-        <a href="https://github.com/RezaIswandi77/pocket-dev-studio./blob/main/assets/ai-change-lifecycle.svg">AI change lifecycle ↗</a><br/>
-        <a href="docs/projects/pocket-dev-studio.md">Engineering case study →</a>
+        <a href="https://github.com/RezaIswandi77/pocket-dev-studio/blob/main/assets/system-architecture.svg">System map ↗</a><br/>
+        <a href="https://github.com/RezaIswandi77/pocket-dev-studio/blob/main/assets/ai-change-lifecycle.svg">AI change lifecycle ↗</a><br/>
+        <a href="docs/projects/pocket-dev-studiomd">Engineering case study →</a>
       </p>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/RezaIswandi77/nexus-business-intelligence-">02 — NEXUS BUSINESS INTELLIGENCE</a></h3>
+      <h3><a href="https://github.com/RezaIswandi77/nexus-business-intelligence">02 — NEXUS BUSINESS INTELLIGENCE</a></h3>
       <p><strong>Business operations · Multi-tenant web application</strong></p>
       <p>A sales operations workspace for organizing leads, deals, activities, and organization-scoped data.</p>
       <p><code>Next.js 15</code> <code>React 19</code> <code>TypeScript</code> <code>PostgreSQL</code> <code>Supabase Auth</code></p>
@@ -69,7 +69,7 @@ I approach engineering as a systems problem. I define boundaries, make trade-off
       <p><sub>STATUS · Active development</sub></p>
       <p>
         <a href="docs/projects/nexus-business-intelligence.md">Engineering case study →</a><br/>
-        <a href="https://github.com/RezaIswandi77/nexus-business-intelligence-/tree/main/docs">Architecture & decisions ↗</a>
+        <a href="https://github.com/RezaIswandi77/nexus-business-intelligence/tree/main/docs">Architecture & decisions ↗</a>
       </p>
     </td>
   </tr>
@@ -84,8 +84,8 @@ Evidence matters more than decorative activity counters. These are specific work
 
 | Project | Verified automation | Evidence |
 |:--|:--|:--|
-| Pocket Dev Studio | Android debug build and configured JVM unit-test task passed in CI | <a href="https://github.com/RezaIswandi77/pocket-dev-studio./actions/runs/51442315484">Workflow run ↗</a> |
-| Nexus Business Intelligence | ESLint and TypeScript checks passed in CI | <a href="https://github.com/RezaIswandi77/nexus-business-intelligence-/actions/runs/51436816034">Workflow run ↗</a> |
+| Pocket Dev Studio | Android debug build and configured JVM unit-test task passed in CI | <a href="https://github.com/RezaIswandi77/pocket-dev-studio/actions/runs/51442315484">Workflow run ↗</a> |
+| Nexus Business Intelligence | ESLint and TypeScript checks passed in CI | <a href="https://github.com/RezaIswandi77/nexus-business-intelligence/actions/runs/51436816034">Workflow run ↗</a> |
 
 <p><a href="docs/QUALITY_EVIDENCE.md">Read the verification record, source commits, and explicit limitations →</a></p>
 
