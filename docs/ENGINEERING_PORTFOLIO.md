@@ -1,12 +1,13 @@
 # Engineering Portfolio
 
-> Technical case studies for selected independent software projects. Each page separates documented implementation, design rationale, known limitations, and future verification.
+> Technical case studies for selected independent software projects. Each page or repository separates documented implementation, design rationale, known limitations, and future verification.
 
-## Featured case studies
+## Featured projects
 
-| Project | Domain | Focus | Current maturity |
+| Project | Domain | Engineering focus | Current maturity |
 |---|---|---|---|
 | [Pocket Dev Studio](projects/pocket-dev-studio.md) | Android developer tooling | Bounded local workflows, reviewed AI changes, deliberate execution | Active development |
+| [Galaxy Engine](https://github.com/RezaIswandi77/galaxy-engine) | Android / 3D visualization | Seeded procedural generation, rendering boundaries, touch interaction, offline persistence | Engineering alpha; APK workflow passed, recent device behavior pending validation |
 | [Nexus Business Intelligence](projects/nexus-business-intelligence.md) | Business systems | Multi-tenant access, auditability, workspace governance | Active development |
 
 ## Engineering themes
@@ -23,13 +24,14 @@ See [Quality Evidence](QUALITY_EVIDENCE.md) for dated CI runs, source commit ref
 
 ## How to evaluate this portfolio
 
-Review the linked source repositories, commit history, architecture decision records, and automated checks. These case studies summarize design intent and documented implementation; they are not substitutes for source review or independent verification.
+Review the linked source repositories, commit history, architecture decision records, and automated checks. These summaries describe design intent and documented implementation; they are not substitutes for source review or independent verification.
 
 **Status vocabulary**
 - **Active development:** implementation is ongoing; behavior and interfaces may change.
+- **Engineering alpha:** a usable or testable implementation exists, but core behavior, compatibility, or release readiness remains under validation.
 - **Validated workflow:** a specific automated workflow passed at a particular commit.
 - **Production-ready:** not claimed for these projects at this stage.
 
 ---
 
-*Update these case studies only after verifying the corresponding source, tests, and workflows.*
+*Update these records only after verifying the corresponding source, tests, and workflows.*
