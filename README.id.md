@@ -15,12 +15,9 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/TYPESCRIPT-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/REACT-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/NEXT.JS-111111?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
-  <img src="https://img.shields.io/badge/NODE.JS-215732?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
-  <img src="https://img.shields.io/badge/POSTGRESQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/KOTLIN-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin" />
+  <strong>SPESIALISASI BAHASA</strong><br />
+  <img src="https://img.shields.io/badge/TYPESCRIPT-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/JAVASCRIPT-F7DF1E?style=for-the-badge&logo=javascript&logoColor=111111" alt="JavaScript" />
 </p>
 
 <p align="center">
@@ -60,7 +57,7 @@ Aplikasi Android untuk membuat dan menjelajahi visualisasi galaksi 3D secara pro
 
 | Area | Teknologi |
 |---|---|
-| **Bahasa** | TypeScript, JavaScript, Kotlin |
+| **Spesialisasi bahasa** | TypeScript, JavaScript |
 | **Frontend & Mobile** | React, Next.js, React Native, Jetpack Compose |
 | **Backend & Data** | Node.js, REST API, Prisma, PostgreSQL, Supabase |
 | **Tools & Delivery** | Git, GitHub Actions |
