@@ -1,16 +1,16 @@
-# Halo, saya Reza 👋
+# Reza Iswandi
 
-**Full-Stack Developer Otodidak | Business Applications & Backend Systems**
+**Full-Stack Developer | Aplikasi Bisnis & Backend Development**
 
-Saya membangun software untuk kebutuhan nyata — mulai dari dashboard bisnis dan aplikasi internal sampai API, model data, autentikasi, dan pengaturan hak akses. Fokus utama saya adalah pengembangan aplikasi full-stack, dengan pendalaman pada backend design dan keamanan aplikasi.
+Saya mengembangkan aplikasi web dan mobile untuk kebutuhan nyata, mulai dari dashboard bisnis dan aplikasi internal sampai API dan sistem berbasis database. Fokus saya adalah membangun aplikasi dengan struktur yang rapi, fungsi yang dapat diandalkan, dan mudah dikembangkan ke depannya.
 
 <p>
-  <img src="https://img.shields.io/badge/KOTLIN-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin" />
   <img src="https://img.shields.io/badge/TYPESCRIPT-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
   <img src="https://img.shields.io/badge/REACT-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
   <img src="https://img.shields.io/badge/NEXT.JS-111111?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
   <img src="https://img.shields.io/badge/NODE.JS-215732?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
   <img src="https://img.shields.io/badge/POSTGRESQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/KOTLIN-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin" />
 </p>
 
 <p>
@@ -20,69 +20,44 @@ Saya membangun software untuk kebutuhan nyata — mulai dari dashboard bisnis da
   <a href="https://github.com/RezaIswandi77/galaxy-engine/actions/workflows/android-apk.yml"><img src="https://github.com/RezaIswandi77/galaxy-engine/actions/workflows/android-apk.yml/badge.svg" alt="Galaxy Engine Android distribution" /></a>
 </p>
 
-## Fokus pekerjaan
-
-- Dashboard bisnis, panel admin, dan aplikasi internal.
-- Workflow penjualan, prospek, dan pelanggan.
-- Backend API, model data relasional, autentikasi, dan otorisasi.
-- Struktur aplikasi yang mudah dirawat, batas keamanan, dan proses delivery.
-
-## Proyek pilihan
+## Proyek Pilihan
 
 ### [Nexus Business Intelligence](https://github.com/RezaIswandi77/nexus-business-intelligence)
-Workspace operasional penjualan multi-tenant untuk mengelola organisasi, prospek, deal, dan pipeline.
+Platform operasional penjualan untuk mengelola prospek, deal, dan pipeline dalam satu sistem.
 
 **Teknologi:** Next.js, React, TypeScript, Supabase, PostgreSQL.
 
-Implementasi saat ini mencakup workflow berdasarkan organisasi, autentikasi, Row Level Security di database, ringkasan pipeline, dan audit event.
+Mencakup workflow berdasarkan organisasi, autentikasi, Row Level Security, ringkasan pipeline, dan audit event.
 
-[Dokumentasi arsitektur](https://github.com/RezaIswandi77/nexus-business-intelligence/blob/main/docs/ARCHITECTURE.md) · [Source code](https://github.com/RezaIswandi77/nexus-business-intelligence)
+[Dokumentasi arsitektur](https://github.com/RezaIswandi77/nexus-business-intelligence/blob/main/docs/ARCHITECTURE.md) · [Repository](https://github.com/RezaIswandi77/nexus-business-intelligence)
 
-**Status:** Pengembangan aktif. Automated testing, verifikasi keamanan lebih mendalam, dan persiapan produksi masih perlu ditingkatkan. Belum siap produksi.
+*Status: Dalam pengembangan aktif.*
 
 ### [Pocket Dev Studio](https://github.com/RezaIswandi77/pocket-dev-studio)
-Workspace coding native Android yang mengeksplorasi pemeriksaan proyek lokal dan bantuan AI untuk perubahan kode, dengan review eksplisit sebelum file diubah.
+Workspace coding native Android yang mengeksplorasi pengelolaan proyek lokal serta bantuan AI untuk review dan perubahan kode.
 
 **Teknologi:** Kotlin, Jetpack Compose, Android SDK.
 
-[Dokumentasi arsitektur](https://github.com/RezaIswandi77/pocket-dev-studio/tree/main/docs) · [Source code](https://github.com/RezaIswandi77/pocket-dev-studio)
+[Dokumentasi](https://github.com/RezaIswandi77/pocket-dev-studio/tree/main/docs) · [Repository](https://github.com/RezaIswandi77/pocket-dev-studio)
 
 ### [Galaxy Engine](https://github.com/RezaIswandi77/galaxy-engine)
-Aplikasi Android untuk membuat dan menjelajahi visualisasi galaksi 3D secara prosedural. Eksperimen di bidang grafis dan mobile development, bukan simulator astrofisika.
+Aplikasi Android untuk membuat dan menjelajahi visualisasi galaksi 3D secara prosedural.
 
 **Teknologi:** TypeScript, React Native, Expo, Three.js, React Three Fiber.
 
-[Source code](https://github.com/RezaIswandi77/galaxy-engine) · [Workflow build Android](https://github.com/RezaIswandi77/galaxy-engine/actions/workflows/android-apk.yml)
+[Repository](https://github.com/RezaIswandi77/galaxy-engine) · [Android builds](https://github.com/RezaIswandi77/galaxy-engine/actions/workflows/android-apk.yml)
 
 ## Teknologi
 
 - **Bahasa:** TypeScript, JavaScript, Kotlin
-- **Frontend:** React, Next.js, React Native, Jetpack Compose
-- **Backend & data:** Node.js, PostgreSQL, Supabase, Prisma, desain REST API
-- **Workflow:** Git, GitHub Actions, automated checks, pipeline build Android
+- **Frontend & Mobile:** React, Next.js, React Native, Jetpack Compose
+- **Backend & Data:** Node.js, REST API, Prisma, PostgreSQL, Supabase
+- **Tools:** Git, GitHub Actions
 
-Badge menunjukkan teknologi yang saya gunakan, bukan klaim bahwa tingkat penguasaan saya sama untuk semuanya.
+## Kontak & Kolaborasi
 
-## Cara saya membangun software
-
-Saya cukup sering menggunakan AI untuk mempercepat implementasi, terutama saat bekerja dari lingkungan development berbasis HP dengan Proot Debian dan Neovim. Namun, hasil AI tetap saya periksa dan tidak langsung dianggap benar.
-
-Hal yang saya periksa:
-- Batas antar-modul dan kemudahan maintenance.
-- Kecocokan versi framework dan dependency.
-- Autentikasi, otorisasi, dan isolasi data.
-- Apakah perilaku aplikasi benar-benar sudah diverifikasi, bukan sekadar build berhasil.
-
-Saya tetap bisa menulis dan mengubah kode secara langsung ketika diperlukan. AI saya gunakan untuk mengurangi pekerjaan repetitif dan mempercepat proses iterasi, bukan menyerahkan keputusan engineering kepadanya.
-
-## Pekerjaan & kolaborasi
-
-Saya terbuka untuk **posisi full-stack developer** maupun **proyek freelance** yang berkaitan dengan aplikasi bisnis, aplikasi internal, dashboard, API, dan software web berbasis database.
+Terbuka untuk **kesempatan full-stack developer** dan **proyek freelance**, terutama dalam pengembangan aplikasi bisnis, dashboard, sistem internal, API, dan software berbasis database.
 
 - [LinkedIn](https://www.linkedin.com/in/reza-iswandi-777092405/)
-- [Semua repository](https://github.com/RezaIswandi77?tab=repositories)
-- [English profile](README.md)
-
----
-
-*Saya berusaha menjelaskan kondisi proyek apa adanya. Build atau workflow CI yang berhasil adalah bukti yang berguna, tetapi tidak otomatis membuktikan seluruh fitur sudah lengkap atau siap produksi.*
+- [Semua Repository](https://github.com/RezaIswandi77?tab=repositories)
+- [English Profile](README.md)
