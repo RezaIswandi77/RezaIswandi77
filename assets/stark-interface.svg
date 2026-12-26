@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+<title id="title">Reza Iswandi — Engineering Interface</title>
+<desc id="desc">A dark futuristic engineering dashboard banner with cyan and amber interface accents and a glowing circular reactor motif.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#070d16"/><stop offset=".55" stop-color="#101d2a"/><stop offset="1" stop-color="#080e17"/></linearGradient>
+  <linearGradient id="cyan" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#7df9ff"/><stop offset="1" stop-color="#1687a8"/></linearGradient>
+  <radialGradient id="core"><stop stop-color="#d8ffff" stop-opacity=".95"/><stop offset=".2" stop-color="#4be7ff" stop-opacity=".75"/><stop offset=".7" stop-color="#1687a8" stop-opacity=".12"/><stop offset="1" stop-color="#1687a8" stop-opacity="0"/></radialGradient>
+  <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#6ddff5" stroke-opacity=".09" stroke-width="1"/></pattern>
+  <filter id="glow"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect width="1200" height="360" rx="18" fill="url(#bg)"/>
+<rect width="1200" height="360" rx="18" fill="url(#grid)"/>
+<path d="M30 28H220M30 28V78M1170 28H980M1170 28V78M30 332H220M30 332V282M1170 332H980M1170 332V282" fill="none" stroke="#4be7ff" stroke-opacity=".7" stroke-width="2"/>
+<g fill="none" stroke="#54dff6" stroke-opacity=".35"><path d="M0 90H360M0 96H260M840 264H1200M940 270H1200"/><path d="M70 0V360M76 0V110M1124 0V360M1118 250V360"/></g>
+<g transform="translate(920 180)" filter="url(#glow)">
+  <circle r="126" fill="url(#core)"/>
+  <circle r="102" stroke="#52e7ff" stroke-opacity=".7" stroke-width="2" fill="none"/>
+  <circle r="86" stroke="#52e7ff" stroke-opacity=".35" stroke-width="1" stroke-dasharray="5 9" fill="none"/>
+  <circle r="64" stroke="#8df8ff" stroke-opacity=".9" stroke-width="3" fill="none"/>
+  <circle r="42" stroke="#f4b65f" stroke-opacity=".85" stroke-width="2" fill="none"/>
+  <path d="M0-116V-82M116 0H82M0 116V82M-116 0H-82M-82-82L-58-58M82-82L58-58M82 82L58 58M-82 82L-58 58" stroke="#75f3ff" stroke-width="3"/>
+  <path d="M0-58L17-17L58 0L17 17L0 58L-17 17L-58 0L-17-17Z" fill="#7df9ff" fill-opacity=".13" stroke="#7df9ff" stroke-width="1.5"/>
+  <circle r="13" fill="#c9ffff"/>
+</g>
+<g font-family="Arial, Helvetica, sans-serif">
+  <text x="92" y="112" fill="#7df9ff" font-size="13" letter-spacing="5">PERSONAL ENGINEERING PROFILE</text>
+  <text x="88" y="177" fill="#f1f7fb" font-size="54" font-weight="700" letter-spacing="1">REZA ISWANDI</text>
+  <path d="M92 198H600" stroke="#4be7ff" stroke-width="2" stroke-opacity=".8"/>
+  <text x="92" y="238" fill="#dce8ef" font-size="21" letter-spacing="2">FULL-STACK DEVELOPER</text>
+  <text x="92" y="272" fill="#91a9b9" font-size="15" letter-spacing="1.5">BUSINESS SYSTEMS  /  BACKEND  /  MOBILE</text>
+  <text x="92" y="315" fill="#f4b65f" font-size="11" letter-spacing="3">DESIGN • BUILD • ITERATE</text>
+  <text x="1080" y="54" text-anchor="end" fill="#6b8798" font-size="10" letter-spacing="2">ENGINEERING INTERFACE // 01</text>
+  <text x="1080" y="316" text-anchor="end" fill="#6b8798" font-size="10" letter-spacing="2">SYSTEM ONLINE</text>
+</g>
+</svg>
