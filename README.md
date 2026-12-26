@@ -5,7 +5,7 @@
 <h3 align="center">Full-Stack Developer · Business Applications · Backend Development</h3>
 
 <p align="center">
-  I build web and mobile applications, with most of my work centered on TypeScript and JavaScript. I enjoy working across the stack, from user interfaces and APIs to the data behind them.
+  I build web and mobile applications, with a focus on how the pieces fit together: application structure, APIs, data models, access control, and the user-facing workflow. I care about keeping code understandable and maintainable as a project grows, rather than optimizing only for the first working demo.
 </p>
 
 <p align="center">
@@ -29,41 +29,41 @@
 
 ---
 
-## ◈ Selected Projects
+## Selected Projects
 
-### [01 / Nexus Business Intelligence](https://github.com/RezaIswandi77/nexus-business-intelligence)
-A sales operations platform focused on keeping leads, deals, and pipeline activity organized in one place.
+### [Nexus Business Intelligence](https://github.com/RezaIswandi77/nexus-business-intelligence)
+A business operations platform taking shape around a practical problem: keeping leads, deals, follow-ups, and team access connected instead of scattered across separate tools.
 
-- **Built with:** Next.js, React, TypeScript, Supabase, PostgreSQL
-- **Current focus:** Organization-based access, authentication, Row Level Security, pipeline summaries, and audit events
-- **Details:** [Architecture](https://github.com/RezaIswandi77/nexus-business-intelligence/blob/main/docs/ARCHITECTURE.md) · [Repository](https://github.com/RezaIswandi77/nexus-business-intelligence)
-- *Status: Active development*
+- **Engineering focus:** Organization-scoped data, authentication, Row Level Security, pipeline visibility, and audit events
+- **Stack:** Next.js, React, TypeScript, Supabase, PostgreSQL
+- **Explore:** [Architecture](https://github.com/RezaIswandi77/nexus-business-intelligence/blob/main/docs/ARCHITECTURE.md) · [Source code](https://github.com/RezaIswandi77/nexus-business-intelligence)
+- *Status: Active development; not presented as production-ready.*
 
-### [02 / Pocket Dev Studio](https://github.com/RezaIswandi77/pocket-dev-studio)
-An Android coding workspace project. The goal is to make local project work more practical, with AI-assisted code review and code changes as part of the workflow.
+### [Pocket Dev Studio](https://github.com/RezaIswandi77/pocket-dev-studio)
+An Android development workspace exploring a controlled AI-assisted workflow: work with local project files, inspect source code, and review proposed changes before applying them.
 
-- **Built with:** Kotlin, Jetpack Compose, Android SDK
-- **Details:** [Documentation](https://github.com/RezaIswandi77/pocket-dev-studio/tree/main/docs) · [Repository](https://github.com/RezaIswandi77/pocket-dev-studio)
+- **Engineering focus:** Native Android interface, local project handling, and human review of AI-generated changes
+- **Stack:** Kotlin, Jetpack Compose, Android SDK
+- **Explore:** [Documentation](https://github.com/RezaIswandi77/pocket-dev-studio/tree/main/docs) · [Source code](https://github.com/RezaIswandi77/pocket-dev-studio)
 
-### [03 / Galaxy Engine](https://github.com/RezaIswandi77/galaxy-engine)
-An Android app for creating and exploring procedural 3D galaxy visuals.
+### [Galaxy Engine](https://github.com/RezaIswandi77/galaxy-engine)
+An Android application for creating procedural 3D galaxy scenes, with an emphasis on visual exploration and adjustable scene parameters—not a physical simulation of galactic evolution.
 
-- **Built with:** TypeScript, React Native, Expo, Three.js, React Three Fiber
-- **Details:** [Repository](https://github.com/RezaIswandi77/galaxy-engine) · [Android builds](https://github.com/RezaIswandi77/galaxy-engine/actions/workflows/android-apk.yml)
+- **Engineering focus:** Interactive 3D rendering and procedural visual generation
+- **Stack:** TypeScript, React Native, Expo, Three.js, React Three Fiber
+- **Explore:** [Source code](https://github.com/RezaIswandi77/galaxy-engine) · [Android builds](https://github.com/RezaIswandi77/galaxy-engine/actions/workflows/android-apk.yml)
 
 ---
 
-## ◈ Technologies I Work With
+## Technologies
 
-| Area | Technologies |
-|---|---|
-| **Core languages** | TypeScript, JavaScript |
-| **Frontend & Mobile** | React, Next.js, React Native, Jetpack Compose |
-| **Backend & Data** | Node.js, REST APIs, Prisma, PostgreSQL, Supabase |
-| **Tools & Delivery** | Git, GitHub Actions |
+- **Languages:** TypeScript, JavaScript
+- **Web and mobile:** React, Next.js, React Native, Jetpack Compose
+- **Backend and data:** Node.js, REST APIs, Prisma, PostgreSQL, Supabase
+- **Tools:** Git, GitHub Actions
 
-React and Next.js are a regular part of my web development work. The other technologies listed here reflect tools I've used across the projects above; the list isn't meant to imply the same level of depth in every one.
+TypeScript and JavaScript are my primary languages. React and Next.js are regular parts of my web development work; the other technologies reflect tools used across the projects above, with varying levels of depth.
 
-## ◈ Collaboration
+## Work and collaboration
 
-I'm open to full-stack development opportunities and freelance work, especially projects involving business applications, dashboards, internal tools, APIs, and database-backed systems.
+Available for full-stack development and freelance projects involving business applications, internal tools, dashboards, APIs, and database-backed products. I’m particularly interested in work where application structure and long-term maintainability matter alongside delivery.
