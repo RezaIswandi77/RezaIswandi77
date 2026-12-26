@@ -5,7 +5,7 @@
 <h3 align="center">Full-Stack Developer · Aplikasi Bisnis · Backend Development</h3>
 
 <p align="center">
-  Saya membangun aplikasi web dan mobile, terutama menggunakan TypeScript dan JavaScript. Saya senang mengerjakan berbagai bagian dalam satu aplikasi, mulai dari antarmuka, API, sampai pengelolaan datanya.
+  Saya membangun aplikasi web dan mobile dengan perhatian pada hubungan antarbagian: struktur aplikasi, API, model data, kontrol akses, dan alur yang digunakan pengguna. Saya berusaha menjaga kode tetap mudah dipahami dan dirawat ketika proyek berkembang, bukan hanya mengejar demo yang cepat berjalan.
 </p>
 
 <p align="center">
@@ -29,41 +29,41 @@
 
 ---
 
-## ◈ Proyek Pilihan
+## Proyek Pilihan
 
-### [01 / Nexus Business Intelligence](https://github.com/RezaIswandi77/nexus-business-intelligence)
-Platform operasional penjualan yang berfokus pada pengelolaan prospek, deal, dan aktivitas pipeline dalam satu tempat.
+### [Nexus Business Intelligence](https://github.com/RezaIswandi77/nexus-business-intelligence)
+Platform operasional bisnis yang dibangun untuk menjawab kebutuhan praktis: menghubungkan prospek, deal, tindak lanjut, dan akses tim agar tidak tersebar di berbagai alat terpisah.
 
+- **Fokus engineering:** Data yang dibatasi per organisasi, autentikasi, Row Level Security, visibilitas pipeline, dan audit event
 - **Teknologi:** Next.js, React, TypeScript, Supabase, PostgreSQL
-- **Fokus pengembangan:** Akses berbasis organisasi, autentikasi, Row Level Security, ringkasan pipeline, dan audit event
-- **Detail:** [Arsitektur](https://github.com/RezaIswandi77/nexus-business-intelligence/blob/main/docs/ARCHITECTURE.md) · [Repository](https://github.com/RezaIswandi77/nexus-business-intelligence)
-- *Status: Masih dalam pengembangan aktif*
+- **Jelajahi:** [Arsitektur](https://github.com/RezaIswandi77/nexus-business-intelligence/blob/main/docs/ARCHITECTURE.md) · [Kode sumber](https://github.com/RezaIswandi77/nexus-business-intelligence)
+- *Status: Masih dalam pengembangan aktif; belum dinyatakan siap produksi.*
 
-### [02 / Pocket Dev Studio](https://github.com/RezaIswandi77/pocket-dev-studio)
-Proyek workspace coding Android. Tujuannya membuat pengelolaan proyek lokal lebih praktis, dengan bantuan AI untuk review dan perubahan kode di dalam alur kerja.
+### [Pocket Dev Studio](https://github.com/RezaIswandi77/pocket-dev-studio)
+Workspace pengembangan Android yang mengeksplorasi alur kerja berbantuan AI dengan kontrol pengguna: mengelola berkas proyek lokal, memeriksa source code, dan meninjau perubahan yang diusulkan AI sebelum menerapkannya.
 
+- **Fokus engineering:** Antarmuka Android native, pengelolaan proyek lokal, dan peninjauan manusia terhadap perubahan dari AI
 - **Teknologi:** Kotlin, Jetpack Compose, Android SDK
-- **Detail:** [Dokumentasi](https://github.com/RezaIswandi77/pocket-dev-studio/tree/main/docs) · [Repository](https://github.com/RezaIswandi77/pocket-dev-studio)
+- **Jelajahi:** [Dokumentasi](https://github.com/RezaIswandi77/pocket-dev-studio/tree/main/docs) · [Kode sumber](https://github.com/RezaIswandi77/pocket-dev-studio)
 
-### [03 / Galaxy Engine](https://github.com/RezaIswandi77/galaxy-engine)
-Aplikasi Android untuk membuat dan menjelajahi visualisasi galaksi 3D secara prosedural.
+### [Galaxy Engine](https://github.com/RezaIswandi77/galaxy-engine)
+Aplikasi Android untuk membuat visualisasi galaksi 3D secara prosedural. Fokusnya adalah eksplorasi visual dan pengaturan parameter scene, bukan simulasi fisika evolusi galaksi.
 
+- **Fokus engineering:** Rendering 3D interaktif dan pembangkitan visual prosedural
 - **Teknologi:** TypeScript, React Native, Expo, Three.js, React Three Fiber
-- **Detail:** [Repository](https://github.com/RezaIswandi77/galaxy-engine) · [Android builds](https://github.com/RezaIswandi77/galaxy-engine/actions/workflows/android-apk.yml)
+- **Jelajahi:** [Kode sumber](https://github.com/RezaIswandi77/galaxy-engine) · [Build Android](https://github.com/RezaIswandi77/galaxy-engine/actions/workflows/android-apk.yml)
 
 ---
 
-## ◈ Teknologi yang Saya Gunakan
+## Teknologi
 
-| Area | Teknologi |
-|---|---|
-| **Bahasa utama** | TypeScript, JavaScript |
-| **Frontend & Mobile** | React, Next.js, React Native, Jetpack Compose |
-| **Backend & Data** | Node.js, REST API, Prisma, PostgreSQL, Supabase |
-| **Tools & Delivery** | Git, GitHub Actions |
+- **Bahasa:** TypeScript, JavaScript
+- **Web dan mobile:** React, Next.js, React Native, Jetpack Compose
+- **Backend dan data:** Node.js, REST API, Prisma, PostgreSQL, Supabase
+- **Tools:** Git, GitHub Actions
 
-React dan Next.js cukup sering saya gunakan dalam pengembangan web. Teknologi lainnya tercantum karena pernah saya gunakan di proyek-proyek di atas, bukan berarti tingkat penguasaan saya sama untuk semuanya.
+TypeScript dan JavaScript adalah bahasa utama yang saya gunakan. React dan Next.js cukup rutin digunakan dalam pengembangan web; teknologi lainnya dicantumkan berdasarkan penggunaannya di proyek-proyek di atas, dengan tingkat pengalaman yang berbeda-beda.
 
-## ◈ Kolaborasi
+## Pekerjaan dan kolaborasi
 
-Terbuka untuk kesempatan full-stack developer dan proyek freelance, terutama dalam pengembangan aplikasi bisnis, dashboard, sistem internal, API, dan aplikasi berbasis database.
+Terbuka untuk pekerjaan full-stack dan proyek freelance yang melibatkan aplikasi bisnis, sistem internal, dashboard, API, serta produk berbasis database. Saya tertarik pada proyek yang membutuhkan struktur aplikasi dan kemudahan pemeliharaan jangka panjang, bukan hanya penyelesaian fitur.
