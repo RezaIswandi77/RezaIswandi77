@@ -2,7 +2,7 @@
   <img src="https://raw.githubusercontent.com/RezaIswandi77/RezaIswandi77/main/assets/stark-interface.svg" alt="Reza Iswandi — Engineering Interface" width="100%" />
 </p>
 
-<h3 align="center">Full-Stack Developer · Business Applications · Backend Development</h3>
+<h3 align="center">Mid-to-Senior Full-Stack Developer · Business Applications · Backend Development</h3>
 
 <p align="center">
   I build web and mobile applications, with a focus on how the pieces fit together: application structure, APIs, data models, access control, and the user-facing workflow. I care about keeping code understandable and maintainable as a project grows, rather than optimizing only for the first working demo.
