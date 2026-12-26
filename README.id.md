@@ -2,7 +2,7 @@
   <img src="https://raw.githubusercontent.com/RezaIswandi77/RezaIswandi77/main/assets/stark-interface.svg" alt="Reza Iswandi — Engineering Interface" width="100%" />
 </p>
 
-<h3 align="center">Full-Stack Developer · Aplikasi Bisnis · Backend Development</h3>
+<h3 align="center">Full-Stack Developer (Mid-to-Senior) · Aplikasi Bisnis · Backend Development</h3>
 
 <p align="center">
   Saya membangun aplikasi web dan mobile dengan perhatian pada hubungan antarbagian: struktur aplikasi, API, model data, kontrol akses, dan alur yang digunakan pengguna. Saya berusaha menjaga kode tetap mudah dipahami dan dirawat ketika proyek berkembang, bukan hanya mengejar demo yang cepat berjalan.
