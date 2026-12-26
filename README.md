@@ -5,7 +5,7 @@
 <h3 align="center">Full-Stack Developer · Business Applications · Backend Development</h3>
 
 <p align="center">
-  Building practical web and mobile software with reliable workflows, clear architecture, and maintainable code.
+  I build web and mobile applications, with most of my work centered on TypeScript and JavaScript. I enjoy working across the stack, from user interfaces and APIs to the data behind them.
 </p>
 
 <p align="center">
@@ -29,45 +29,41 @@
 
 ---
 
-## ◈ Featured Projects
+## ◈ Selected Projects
 
 ### [01 / Nexus Business Intelligence](https://github.com/RezaIswandi77/nexus-business-intelligence)
-A sales operations platform for managing leads, deals, and pipeline activity across organizations.
+A sales operations platform focused on keeping leads, deals, and pipeline activity organized in one place.
 
-- **Stack:** Next.js, React, TypeScript, Supabase, PostgreSQL
-- **Core:** Organization-scoped workflows, authentication, Row Level Security, pipeline summaries, and audit events
-- **Links:** [Architecture](https://github.com/RezaIswandi77/nexus-business-intelligence/blob/main/docs/ARCHITECTURE.md) · [Repository](https://github.com/RezaIswandi77/nexus-business-intelligence)
+- **Built with:** Next.js, React, TypeScript, Supabase, PostgreSQL
+- **Current focus:** Organization-based access, authentication, Row Level Security, pipeline summaries, and audit events
+- **Details:** [Architecture](https://github.com/RezaIswandi77/nexus-business-intelligence/blob/main/docs/ARCHITECTURE.md) · [Repository](https://github.com/RezaIswandi77/nexus-business-intelligence)
 - *Status: Active development*
 
 ### [02 / Pocket Dev Studio](https://github.com/RezaIswandi77/pocket-dev-studio)
-A native Android coding workspace exploring local project management and AI-assisted code review and changes.
+An Android coding workspace project. The goal is to make local project work more practical, with AI-assisted code review and code changes as part of the workflow.
 
-- **Stack:** Kotlin, Jetpack Compose, Android SDK
-- **Links:** [Documentation](https://github.com/RezaIswandi77/pocket-dev-studio/tree/main/docs) · [Repository](https://github.com/RezaIswandi77/pocket-dev-studio)
+- **Built with:** Kotlin, Jetpack Compose, Android SDK
+- **Details:** [Documentation](https://github.com/RezaIswandi77/pocket-dev-studio/tree/main/docs) · [Repository](https://github.com/RezaIswandi77/pocket-dev-studio)
 
 ### [03 / Galaxy Engine](https://github.com/RezaIswandi77/galaxy-engine)
-An Android application for creating and exploring procedural 3D galaxy visuals.
+An Android app for creating and exploring procedural 3D galaxy visuals.
 
-- **Stack:** TypeScript, React Native, Expo, Three.js, React Three Fiber
-- **Links:** [Repository](https://github.com/RezaIswandi77/galaxy-engine) · [Android builds](https://github.com/RezaIswandi77/galaxy-engine/actions/workflows/android-apk.yml)
+- **Built with:** TypeScript, React Native, Expo, Three.js, React Three Fiber
+- **Details:** [Repository](https://github.com/RezaIswandi77/galaxy-engine) · [Android builds](https://github.com/RezaIswandi77/galaxy-engine/actions/workflows/android-apk.yml)
 
 ---
 
-## ◈ Technical Stack
+## ◈ Technologies I Work With
 
 | Area | Technologies |
 |---|---|
-| **Core language specializations** | TypeScript, JavaScript |
+| **Core languages** | TypeScript, JavaScript |
 | **Frontend & Mobile** | React, Next.js, React Native, Jetpack Compose |
 | **Backend & Data** | Node.js, REST APIs, Prisma, PostgreSQL, Supabase |
 | **Tools & Delivery** | Git, GitHub Actions |
 
----
+React and Next.js are a regular part of my web development work. The other technologies listed here reflect tools I've used across the projects above; the list isn't meant to imply the same level of depth in every one.
 
 ## ◈ Collaboration
 
-Open to full-stack developer opportunities and freelance projects involving business applications, dashboards, internal tools, APIs, and database-driven software.
-
-<p align="center">
-  <sub>ENGINEERED WITH CURIOSITY · BUILT FOR REAL-WORLD USE</sub>
-</p>
+I'm open to full-stack development opportunities and freelance work, especially projects involving business applications, dashboards, internal tools, APIs, and database-backed systems.
