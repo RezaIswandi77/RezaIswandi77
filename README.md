@@ -88,7 +88,6 @@ Terbuka untuk **kesempatan full-stack developer** dan **proyek freelance**, teru
 
 - [LinkedIn](https://www.linkedin.com/in/reza-iswandi-777092405/)
 - [Semua repository](https://github.com/RezaIswandi77?tab=repositories)
-- [Versi Bahasa Indonesia](README.id.md)
 
 ---
 
