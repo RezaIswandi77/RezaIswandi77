@@ -1,103 +1,88 @@
 # Hi, I'm Reza 👋
 
-**Self-taught Full-Stack Developer focused on Business Applications & Backend Systems.**
+**Self-taught Full-Stack Developer | Business Applications & Backend Systems**
 
-I build web applications for business workflows: dashboards, internal tools, sales operations, APIs, databases, authentication, and access control. I've also worked on operational software used in real business settings.
+I build software for real workflows — from business dashboards and internal tools to APIs, data models, authentication, and access control. My strongest direction is full-stack application development, with growing depth in backend design and application security.
 
-<div align="left">
-
+<p>
   <img src="https://img.shields.io/badge/KOTLIN-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin" />
   <img src="https://img.shields.io/badge/TYPESCRIPT-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
   <img src="https://img.shields.io/badge/REACT-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
   <img src="https://img.shields.io/badge/NEXT.JS-111111?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
   <img src="https://img.shields.io/badge/NODE.JS-215732?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
   <img src="https://img.shields.io/badge/POSTGRESQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+</p>
 
-</div>
-
-<div align="left">
-
-  <a href="https://github.com/RezaIswandi77/pocket-dev-studio/actions/workflows/android.yml"><img src="https://github.com/RezaIswandi77/pocket-dev-studio/actions/workflows/android.yml/badge.svg" alt="Pocket Dev Studio Android CI" /></a>
+<p>
   <a href="https://github.com/RezaIswandi77/nexus-business-intelligence/actions/workflows/quality.yml"><img src="https://github.com/RezaIswandi77/nexus-business-intelligence/actions/workflows/quality.yml/badge.svg" alt="Nexus quality checks" /></a>
+  <a href="https://github.com/RezaIswandi77/pocket-dev-studio/actions/workflows/android.yml"><img src="https://github.com/RezaIswandi77/pocket-dev-studio/actions/workflows/android.yml/badge.svg" alt="Pocket Dev Studio Android build" /></a>
+  <a href="https://github.com/RezaIswandi77/galaxy-engine/actions/workflows/quality.yml"><img src="https://github.com/RezaIswandi77/galaxy-engine/actions/workflows/quality.yml/badge.svg" alt="Galaxy Engine quality checks" /></a>
+  <a href="https://github.com/RezaIswandi77/galaxy-engine/actions/workflows/android-apk.yml"><img src="https://github.com/RezaIswandi77/galaxy-engine/actions/workflows/android-apk.yml/badge.svg" alt="Galaxy Engine Android distribution" /></a>
+</p>
 
-</div>
+## What I work on
 
-## What I focus on
-
-- Business dashboards and admin panels.
-- Sales, lead, and customer management workflows.
-- Internal tools for day-to-day operations.
+- Business dashboards, admin panels, and internal applications.
+- Sales, lead, and customer workflows.
 - Backend APIs, relational data models, authentication, and authorization.
-- Maintainable application architecture and reliable delivery.
+- Maintainable application structure, security boundaries, and delivery workflows.
 
-My main direction is **full-stack development for business applications**, with growing depth in backend systems, database design, and application security.
-
-## Featured project
+## Selected work
 
 ### [Nexus Business Intelligence](https://github.com/RezaIswandi77/nexus-business-intelligence)
+A multi-tenant sales-operations workspace for organizations, leads, deals, and pipeline visibility.
 
-A sales-operations application for managing organizations, leads, deals, and pipeline activity.
+**Built with:** Next.js, React, TypeScript, Supabase, PostgreSQL.
 
-This is the project that best represents the kind of software I want to build. Current implementation includes:
+Current work includes organization-scoped workflows, authentication, database Row Level Security, pipeline summaries, and audit events.
 
-- Email/password authentication and organization workspaces.
-- Organization-scoped lead and deal workflows.
-- PostgreSQL storage with Row Level Security.
-- Pipeline summaries and database audit events.
+[Architecture notes](https://github.com/RezaIswandi77/nexus-business-intelligence/blob/main/docs/ARCHITECTURE.md) · [Source code](https://github.com/RezaIswandi77/nexus-business-intelligence)
 
-**Stack:** Next.js, React, TypeScript, Supabase, PostgreSQL.
-
-**Status:** Active development. Core workflows are being built and refined. Automated test coverage, deeper security verification, and production hardening still need work. This is not presented as a production-ready commercial product.
-
-[View repository](https://github.com/RezaIswandi77/nexus-business-intelligence)
-
-## Other projects
+**Status:** Active development. Automated test coverage, deeper security verification, and production hardening remain in progress. Not production-ready.
 
 ### [Pocket Dev Studio](https://github.com/RezaIswandi77/pocket-dev-studio)
+A native Android coding workspace exploring local project inspection and AI-assisted changes with explicit review before files are modified.
 
-A native Android coding workspace exploring local project inspection and AI-assisted code changes, with a review step before files are modified.
+**Built with:** Kotlin, Jetpack Compose, Android SDK.
 
-**Stack:** Kotlin, Jetpack Compose, Android SDK.
+[Architecture notes](https://github.com/RezaIswandi77/pocket-dev-studio/tree/main/docs) · [Source code](https://github.com/RezaIswandi77/pocket-dev-studio)
 
 ### [Galaxy Engine](https://github.com/RezaIswandi77/galaxy-engine)
+An Android app for generating and exploring procedural 3D galaxy-inspired scenes. An experiment in graphics and mobile development, not an astrophysics simulator.
 
-An Android app for creating and exploring procedural 3D galaxy-inspired scenes. A personal experiment in graphics and mobile development.
+**Built with:** TypeScript, React Native, Expo, Three.js, React Three Fiber.
 
-**Stack:** TypeScript, React Native, Expo, Three.js, React Three Fiber.
+[Source code](https://github.com/RezaIswandi77/galaxy-engine) · [Android build workflow](https://github.com/RezaIswandi77/galaxy-engine/actions/workflows/android-apk.yml)
 
-## Tools I work with
+## Tools and technologies
 
 - **Languages:** TypeScript, JavaScript, Kotlin
 - **Frontend:** React, Next.js, React Native, Jetpack Compose
-- **Backend and data:** Node.js, PostgreSQL, Supabase, Prisma, REST API design
-- **Development:** Git, GitHub Actions, automated checks and build workflows
+- **Backend & data:** Node.js, PostgreSQL, Supabase, Prisma, REST API design
+- **Workflow:** Git, GitHub Actions, automated checks, Android build pipelines
 
-My experience varies across these tools and projects. The badges above indicate technologies I work with, not a claim of equal proficiency in all of them.
+The badges show technologies I work with; they do not imply equal depth across every tool.
 
-## How I work
+## How I build
 
-I use AI tools regularly to speed up implementation, especially when working with limited hardware. But generated code is not something I blindly accept.
+I use AI tools regularly to accelerate implementation, particularly while working from a phone-based development setup with Proot Debian and Neovim. I still review generated changes rather than treating them as trusted output.
 
-I review the structure and modularity, check dependency and framework versions, inspect authentication and data boundaries, and test the behavior I can verify. I also work directly in my development environment and make changes myself when that is the better option.
+My checks focus on:
+- Module boundaries and maintainability.
+- Framework and dependency version compatibility.
+- Authentication, authorization, and data isolation.
+- Whether the behavior is actually verified — not just whether the build passes.
 
-My usual priorities are:
+I can implement code directly when needed. I use AI to reduce repetitive work and shorten the feedback loop, not to hand over engineering decisions.
 
-- Understand the problem and data model before adding features.
-- Keep responsibilities separated so the code remains maintainable.
-- Treat authentication, permissions, and tenant boundaries as core requirements.
-- Verify changes instead of assuming a successful build means everything works.
-- Be clear about what is implemented, tested, and still unfinished.
+## Work & collaboration
 
-## Work and collaboration
-
-I'm open to **full-stack developer roles** and **freelance projects** involving business applications.
-
-I can help build or improve dashboards, admin panels, sales workflows, internal tools, APIs, and database-backed web applications.
+I'm open to **full-stack developer roles** and **freelance work** involving business applications, internal tools, dashboards, APIs, and database-backed web software.
 
 - [LinkedIn](https://www.linkedin.com/in/reza-iswandi-777092405/)
-- [GitHub repositories](https://github.com/RezaIswandi77?tab=repositories)
-- [Indonesian profile](README.id.md)
+- [All repositories](https://github.com/RezaIswandi77?tab=repositories)
+- [Profile in Indonesian](README.id.md)
 
 ---
 
-*I prefer to show the actual state of a project. A successful build or CI workflow is useful evidence, but it does not automatically prove complete functionality or production readiness.*
+*I aim to describe each project's actual state. A passing build or CI workflow is useful evidence, but it does not by itself prove complete functionality or production readiness.*
