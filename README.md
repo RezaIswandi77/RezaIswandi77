@@ -1,175 +1,76 @@
-<!-- Reza Iswandi | Independent Software Development Portfolio -->
+# Hi, I'm Reza 👋
 
-<div align="center">
-  <img src="assets/profile-header.svg" alt="Reza Iswandi — Independent Engineering" width="100%" />
+I'm a self-taught software developer from Indonesia. I build web and Android applications, usually taking a project from the first idea through the interface, backend, data model, and build process.
 
-  <p><strong>INDEPENDENT SOFTWARE DEVELOPER · FULL-STACK & ANDROID · PRODUCT BUILDER</strong></p>
-  <p>Designing, building, and validating useful software systems.</p>
+Most of what I know has come from building, debugging, reading documentation, and figuring things out when something doesn't work. I care about understanding how the pieces fit together—not just getting a screen to look right.
 
-  <p>
-    <a href="#selected-work">Selected work</a> ·
-    <a href="#engineering-evidence">Engineering evidence</a> ·
-    <a href="#technical-toolkit">Technical toolkit</a> ·
-    <a href="#principles">Principles</a>
-  </p>
-  <p>
-    <a href="docs/ENGINEERING_PORTFOLIO.md">Engineering portfolio</a> ·
-    <a href="docs/QUALITY_EVIDENCE.md">CI & quality evidence</a> ·
-    <a href="https://github.com/RezaIswandi77?tab=repositories">All repositories</a>
-  </p>
+Right now, I'm spending more time on Android development, application architecture, and projects that let me experiment with graphics and AI-assisted workflows.
 
-  <p><strong>CORE TECHNOLOGIES</strong></p>
-  <p>
-    <img src="https://img.shields.io/badge/KOTLIN-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin" />
-    <img src="https://img.shields.io/badge/TYPESCRIPT-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
-    <img src="https://img.shields.io/badge/REACT-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
-    <img src="https://img.shields.io/badge/NEXT.JS-111111?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
-    <img src="https://img.shields.io/badge/NODE.JS-215732?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
-    <img src="https://img.shields.io/badge/POSTGRESQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-    <img src="https://img.shields.io/badge/THREE.JS-111111?style=flat-square&logo=threedotjs&logoColor=white" alt="Three.js" />
-  </p>
-  <p>
-    <a href="https://github.com/RezaIswandi77/pocket-dev-studio/actions/workflows/android.yml"><img src="https://github.com/RezaIswandi77/pocket-dev-studio/actions/workflows/android.yml/badge.svg" alt="Pocket Dev Studio Android CI" /></a>
-    <a href="https://github.com/RezaIswandi77/nexus-business-intelligence/actions/workflows/quality.yml"><img src="https://github.com/RezaIswandi77/nexus-business-intelligence/actions/workflows/quality.yml/badge.svg" alt="Nexus quality checks" /></a>
-    <a href="https://github.com/RezaIswandi77/galaxy-engine/actions/workflows/android-apk.yml"><img src="https://github.com/RezaIswandi77/galaxy-engine/actions/workflows/android-apk.yml/badge.svg" alt="Galaxy Engine Android CI" /></a>
-  </p>
-</div>
+- 🌱 Currently learning: deeper Android engineering, Kotlin, and software architecture.
+- 🛠️ Interested in: full-stack development, mobile apps, developer tools, and 3D graphics.
+- 🤝 Open to: technical discussions, code review, collaboration, and learning from other developers.
 
----
+## Projects I'm working on
 
-## 00 / Engineering profile
+### [Pocket Dev Studio](https://github.com/RezaIswandi77/pocket-dev-studio)
 
-I'm an independent software developer building applications end-to-end: interfaces, application logic, APIs, data models, authentication, persistence, and delivery workflows.
+An Android project exploring whether a phone can be a practical place to work on code—not just view it. I'm building a mobile development workspace with project browsing and carefully controlled AI-assisted editing.
 
-My work spans full-stack web development and Android applications. I approach engineering as a systems problem: define boundaries, make trade-offs explicit, account for operational constraints, and verify behavior with code and tests.
+**Built with:** Kotlin, Jetpack Compose, Android SDK.
 
-I value maintainability, clear technical reasoning, and useful outcomes over technology for its own sake. I document what is implemented, what has been tested, and what remains unverified.
+**Current focus:** improving the core editing workflow, making file operations predictable, and keeping AI-suggested changes reviewable before they are applied.
 
-<a id="selected-work"></a>
+[Source code](https://github.com/RezaIswandi77/pocket-dev-studio) · [Architecture](https://github.com/RezaIswandi77/pocket-dev-studio/blob/main/assets/system-architecture.svg)
 
-## 01 / Selected work
+### [Galaxy Engine](https://github.com/RezaIswandi77/galaxy-engine)
 
-### 01 — [POCKET DEV STUDIO](https://github.com/RezaIswandi77/pocket-dev-studio)
+A procedural 3D galaxy generator for Android. Users can generate different galaxy-like structures, explore them, adjust settings, and save configurations locally. This is a visual/creative tool, not an astrophysics simulator.
 
-**Android · Mobile developer environment**
+**Built with:** TypeScript, React Native, Expo, Three.js, React Three Fiber.
 
-A native Android workspace exploring practical coding workflows on resource-constrained devices, with a controlled path from project inspection to AI-assisted changes.
+**Current status:** engineering alpha. An Android APK can be built through GitHub Actions. I still need to validate the latest camera and saved-project changes on physical devices.
 
-- **Stack:** Kotlin, Jetpack Compose, Android SDK, JUnit
-- **Engineering focus:** Project navigation, bounded file operations, reviewed AI changes, and explicit command execution.
-- **Status:** Active development.
+[Source code](https://github.com/RezaIswandi77/galaxy-engine) · [Latest Android build](https://github.com/RezaIswandi77/galaxy-engine/actions/runs/51788779403)
 
-Project notes:
-- [System architecture](https://github.com/RezaIswandi77/pocket-dev-studio/blob/main/assets/system-architecture.svg)
-- [AI change lifecycle](https://github.com/RezaIswandi77/pocket-dev-studio/blob/main/assets/ai-change-lifecycle.svg)
-- [Engineering case study](docs/projects/pocket-dev-studio.md)
+### [Nexus Business Intelligence](https://github.com/RezaIswandi77/nexus-business-intelligence)
 
-### 02 — [GALAXY ENGINE](https://github.com/RezaIswandi77/galaxy-engine)
+A web application for organizing sales activity, leads, deals, and organization-specific data.
 
-**Android · Procedural 3D visualization**
+**Built with:** Next.js, React, TypeScript, PostgreSQL, Supabase Auth.
 
-An offline-first Android application for generating and exploring cinematic, galaxy-inspired 3D structures. Includes seeded generation, visual presets, touch camera controls, and a local library for saved configurations.
+**Current focus:** tenant boundaries, authentication and authorization, and making business workflows easier to track.
 
-- **Stack:** TypeScript, Expo, React Native, Three.js, React Three Fiber, Expo GL
-- **Engineering focus:** Procedural generation, rendering boundaries, touch interaction, offline persistence, and Android CI delivery.
-- **Status:** Engineering alpha; Android APK build available. Recent interaction and storage changes still need physical-device validation.
+[Source code](https://github.com/RezaIswandi77/nexus-business-intelligence)
 
-Project links:
-- [Source code](https://github.com/RezaIswandi77/galaxy-engine)
-- [Latest Android CI build](https://github.com/RezaIswandi77/galaxy-engine/actions/runs/51788779403)
-- [Engineering documentation](https://github.com/RezaIswandi77/galaxy-engine#readme)
+## What I work with
 
-### 03 — [NEXUS BUSINESS INTELLIGENCE](https://github.com/RezaIswandi77/nexus-business-intelligence)
+- **Languages:** TypeScript, JavaScript, Kotlin
+- **Frontend:** React, Next.js, React Native, Jetpack Compose
+- **Backend & data:** Node.js, PostgreSQL, Supabase, Prisma, API design
+- **Other areas:** Three.js, React Three Fiber, Git, GitHub Actions
 
-**Business operations · Multi-tenant web application**
+This is a mix of tools I've used in projects and areas I'm actively learning. I wouldn't describe myself as equally experienced in all of them.
 
-A sales operations workspace for organizing leads, deals, activities, and organization-scoped data.
+## A few things I try to follow
 
-- **Stack:** Next.js, React, TypeScript, PostgreSQL, Supabase Auth
-- **Engineering focus:** Tenant boundaries, identity and authorization, auditability, and workflow quality.
-- **Status:** Active development.
+- Understand the problem before adding more features.
+- Keep permissions and data boundaries explicit.
+- Test what can be tested, and be honest about what hasn't been verified.
+- Prefer small changes that are easy to review and debug.
+- Treat device limits and real user workflows as part of the engineering problem.
 
-Project notes:
-- [Engineering case study](docs/projects/nexus-business-intelligence.md)
-- [Architecture and decisions](https://github.com/RezaIswandi77/nexus-business-intelligence/tree/main/docs)
+## Build notes and verification
 
-<a id="engineering-evidence"></a>
+I use GitHub Actions for automated checks and Android builds where it makes sense. You can inspect the actual workflow runs below; a green build is evidence that a particular workflow passed for a particular commit, not proof that an entire product is finished.
 
-## 02 / Engineering evidence
+- [Pocket Dev Studio — Android workflow](https://github.com/RezaIswandi77/pocket-dev-studio/actions/workflows/android.yml)
+- [Galaxy Engine — Android build workflow](https://github.com/RezaIswandi77/galaxy-engine/actions/workflows/android-apk.yml)
+- [Nexus Business Intelligence — quality workflow](https://github.com/RezaIswandi77/nexus-business-intelligence/actions/workflows/quality.yml)
+- [More detailed quality notes](docs/QUALITY_EVIDENCE.md)
 
-Evidence matters more than decorative activity counters. The following records point to specific automated workflow runs and their scope.
+## Find me
 
-| Project | Recorded CI result | Evidence |
-|:--|:--|:--|
-| Pocket Dev Studio | Android debug build and configured JVM unit-test task passed for the recorded commit | [Workflow run ↗](https://github.com/RezaIswandi77/pocket-dev-studio/actions/runs/51442315484) |
-| Galaxy Engine | Android APK distribution workflow completed successfully; quality checks passed for the recorded commit | [Android build ↗](https://github.com/RezaIswandi77/galaxy-engine/actions/runs/51788779403) · [Quality checks ↗](https://github.com/RezaIswandi77/galaxy-engine/actions/runs/51788779373) |
-| Nexus Business Intelligence | ESLint and TypeScript checks passed for the recorded commit | [Workflow run ↗](https://github.com/RezaIswandi77/nexus-business-intelligence/actions/runs/51436816034) |
+- [GitHub repositories](https://github.com/RezaIswandi77?tab=repositories)
+- [LinkedIn](https://www.linkedin.com/in/reza-iswandi-777092405/)
 
-[Read the verification record, source commits, and limitations →](docs/QUALITY_EVIDENCE.md)
-
-<details>
-  <summary><strong>What CI does — and does not — prove</strong></summary>
-  <ul>
-    <li>A successful build proves that the configured workflow completed for a particular commit. It does not establish complete feature correctness or production readiness.</li>
-    <li>A passing unit-test task only covers the tests that actually ran; it does not prove all application behavior.</li>
-    <li>Galaxy Engine's latest camera and local-library changes still need physical-device validation.</li>
-    <li>Nexus's lint and type-check results do not establish PostgreSQL RLS correctness, database integration coverage, or end-to-end security.</li>
-    <li>Workflow links are dated evidence snapshots, not permanent guarantees about the current default branch.</li>
-  </ul>
-</details>
-
-<a id="technical-toolkit"></a>
-
-## 03 / Technical toolkit
-
-<div align="center">
-  <p><strong>APPLICATION DEVELOPMENT</strong></p>
-  <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" alt="Kotlin" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/Next.js-111111?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" />
-  <img src="https://img.shields.io/badge/Node.js-215732?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/Three.js-111111?style=for-the-badge&logo=threedotjs&logoColor=white" alt="Three.js" />
-</div>
-
-| Domain | Technologies and practices |
-|:--|:--|
-| Web applications | TypeScript, JavaScript, React, Next.js, Node.js |
-| Backend and data | API design, PostgreSQL, Supabase, Prisma, relational modeling |
-| Android | Kotlin, Jetpack Compose, React Native, Expo |
-| 3D graphics | Three.js, React Three Fiber, Expo GL |
-| Quality and delivery | Git, GitHub Actions, linting, type checking, unit testing |
-| Interface engineering | Responsive UI, component systems, design systems |
-
-<details>
-  <summary><strong>How to interpret this toolkit</strong></summary>
-  This list reflects hands-on use or active exploration. It is not a claim of equal proficiency in every technology.
-</details>
-
-## 04 / Engineering principles
-
-<a id="principles"></a>
-
-- **Boundaries before features** — define ownership, permissions, and failure domains early.
-- **Evidence before claims** — distinguish implemented behavior, tested behavior, and planned work.
-- **Human control matters** — make sensitive actions, automation, and AI-assisted changes reviewable.
-- **Constraints are design inputs** — account for device resources, operational realities, and user workflows.
-- **Small verified steps** — prefer testable improvements over large, opaque rewrites.
-
-## 05 / Current engineering direction
-
-The current direction is to deepen application architecture, Android development, backend engineering, and controlled AI integration through projects with real implementation constraints.
-
-1. Continue developing Pocket Dev Studio's core engineering foundation.
-2. Validate Galaxy Engine on physical Android devices and expand its rendering and export capabilities.
-3. Strengthen tenant-isolation and lifecycle tests in Nexus Business Intelligence.
-4. Improve reproducible quality checks and technical documentation across projects.
-
-## 06 / Collaboration
-
-Open to thoughtful collaboration, technical discussion, code review, and learning from experienced engineers and product builders.
-
-<div align="center">
-  <sub>BUILD DELIBERATELY · VERIFY THE DETAILS · SHIP USEFUL SYSTEMS</sub>
-</div>
+I'm always glad to talk with people who build software, share what they're learning, or have thoughtful feedback on these projects.
