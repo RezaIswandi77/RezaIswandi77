@@ -1,52 +1,67 @@
 # Halo, saya Reza 👋
 
-Saya developer yang belajar secara mandiri dan berfokus pada **pengembangan aplikasi bisnis**.
+**Full-Stack Developer otodidak dengan fokus pada Business Applications & Backend Systems.**
 
-Saya membangun aplikasi web untuk membantu orang mengelola data dan pekerjaan sehari-hari dalam bisnis. Pekerjaan saya mencakup frontend dan backend: tampilan aplikasi, API, database, autentikasi, hak akses, dan alur kerja.
+Saya membangun aplikasi untuk kebutuhan bisnis: dashboard, aplikasi internal, alur penjualan, API, database, autentikasi, dan pengaturan hak akses. Saya juga pernah mengerjakan software operasional yang digunakan dalam konteks bisnis nyata.
 
-Saya banyak belajar lewat praktik langsung, membaca dokumentasi, melakukan pengujian, dan mencari tahu penyebab ketika sesuatu tidak berjalan. Saya berusaha menjelaskan dengan jujur bagian mana yang sudah dibuat, sudah diuji, dan masih perlu dikerjakan.
+<div align="left">
+
+  <img src="https://img.shields.io/badge/KOTLIN-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin" />
+  <img src="https://img.shields.io/badge/TYPESCRIPT-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/REACT-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/NEXT.JS-111111?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
+  <img src="https://img.shields.io/badge/NODE.JS-215732?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
+  <img src="https://img.shields.io/badge/POSTGRESQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+
+</div>
+
+<div align="left">
+
+  <a href="https://github.com/RezaIswandi77/pocket-dev-studio/actions/workflows/android.yml"><img src="https://github.com/RezaIswandi77/pocket-dev-studio/actions/workflows/android.yml/badge.svg" alt="Pocket Dev Studio Android CI" /></a>
+  <a href="https://github.com/RezaIswandi77/nexus-business-intelligence/actions/workflows/quality.yml"><img src="https://github.com/RezaIswandi77/nexus-business-intelligence/actions/workflows/quality.yml/badge.svg" alt="Nexus quality checks" /></a>
+
+</div>
 
 ## Fokus saya
 
-Saya paling tertarik mengembangkan:
-
 - Dashboard dan panel administrasi bisnis.
 - Sistem pengelolaan penjualan, prospek, dan pelanggan.
-- Aplikasi internal untuk membantu pekerjaan operasional.
-- Backend API, struktur database, autentikasi, dan pengaturan hak akses.
+- Aplikasi internal untuk kebutuhan operasional.
+- Backend API, desain database relasional, autentikasi, dan otorisasi.
+- Arsitektur aplikasi yang mudah dirawat dan proses delivery yang terukur.
 
-Fokus utama saya adalah **Full-Stack Development untuk Business Applications**. Saya menggabungkan kemampuan frontend, backend, dan database untuk menyelesaikan kebutuhan dalam satu bidang yang jelas.
+Arah utama saya adalah **full-stack development untuk aplikasi bisnis**, dengan pendalaman pada backend systems, desain database, dan keamanan aplikasi.
 
 ## Proyek utama
 
 ### [Nexus Business Intelligence](https://github.com/RezaIswandi77/nexus-business-intelligence)
 
-Aplikasi untuk mengelola organisasi, prospek, deal, dan aktivitas pipeline penjualan.
+Aplikasi operasional penjualan untuk mengelola organisasi, prospek, deal, dan aktivitas pipeline.
 
-Proyek ini paling mewakili jenis pekerjaan yang ingin saya tekuni. Beberapa bagian yang sudah diimplementasikan:
+Proyek ini paling mewakili jenis software yang ingin saya kembangkan. Implementasi saat ini mencakup:
 
 - Autentikasi email/password dan workspace organisasi.
-- Pengelolaan prospek dan deal berdasarkan organisasi.
-- Penyimpanan data PostgreSQL dengan Row Level Security.
-- Ringkasan pipeline dan pencatatan aktivitas perubahan data.
+- Alur pengelolaan prospek dan deal berdasarkan organisasi.
+- Penyimpanan PostgreSQL dengan Row Level Security.
+- Ringkasan pipeline dan audit event database.
 
 **Teknologi:** Next.js, React, TypeScript, Supabase, PostgreSQL.
 
-**Status:** masih dalam pengembangan aktif. Beberapa alur utama sudah dibuat, tetapi cakupan automated testing dan persiapan untuk penggunaan produksi masih perlu ditingkatkan. Saya tidak menyebutnya sebagai produk komersial yang sudah siap produksi.
+**Status:** Masih dalam pengembangan aktif. Alur utama sedang dibangun dan disempurnakan. Cakupan automated testing, verifikasi keamanan lebih mendalam, dan persiapan produksi masih perlu ditingkatkan. Saya tidak menyebutnya sebagai produk komersial yang sudah siap produksi.
 
-[Repository dan detail implementasi](https://github.com/RezaIswandi77/nexus-business-intelligence)
+[Lihat repository](https://github.com/RezaIswandi77/nexus-business-intelligence)
 
 ## Proyek lainnya
 
 ### [Pocket Dev Studio](https://github.com/RezaIswandi77/pocket-dev-studio)
 
-Workspace coding native Android yang mengeksplorasi pemeriksaan proyek secara lokal dan bantuan AI untuk perubahan kode, dengan proses review sebelum file diubah.
+Workspace coding native Android yang mengeksplorasi pemeriksaan proyek lokal dan bantuan AI untuk perubahan kode, dengan proses review sebelum file diubah.
 
 **Teknologi:** Kotlin, Jetpack Compose, Android SDK.
 
 ### [Galaxy Engine](https://github.com/RezaIswandi77/galaxy-engine)
 
-Aplikasi Android untuk membuat dan menjelajahi visualisasi galaksi 3D secara prosedural. Ini adalah eksperimen pribadi di bidang grafis dan pengembangan mobile, di luar fokus utama saya pada aplikasi bisnis.
+Aplikasi Android untuk membuat dan menjelajahi visualisasi galaksi 3D secara prosedural. Ini adalah eksperimen pribadi di bidang grafis dan pengembangan mobile.
 
 **Teknologi:** TypeScript, React Native, Expo, Three.js, React Three Fiber.
 
@@ -57,15 +72,21 @@ Aplikasi Android untuk membuat dan menjelajahi visualisasi galaksi 3D secara pro
 - **Backend dan data:** Node.js, PostgreSQL, Supabase, Prisma, desain REST API
 - **Development:** Git, GitHub Actions, automated checks dan build workflow
 
-Pengalaman saya dengan setiap teknologi berbeda-beda, tergantung proyek dan penggunaannya. Saya masih terus belajar dan tidak menganggap semuanya sudah saya kuasai pada tingkat yang sama.
+Pengalaman saya dengan setiap teknologi berbeda-beda. Badge di atas menunjukkan teknologi yang saya gunakan, bukan klaim bahwa tingkat penguasaan saya sama untuk semuanya.
 
-## Cara saya mengerjakan sesuatu
+## Cara saya bekerja
 
-- Pahami masalah dan struktur datanya sebelum menambah fitur.
-- Pikirkan autentikasi, hak akses, dan batas data sejak awal.
-- Buat perubahan bertahap supaya lebih mudah diperiksa dan diperbaiki.
-- Uji bagian yang memang bisa diuji, dan jelaskan jika ada bagian yang belum diuji.
-- Utamakan aplikasi yang menyelesaikan kebutuhan nyata, bukan fitur yang hanya terlihat menarik.
+Saya cukup sering menggunakan AI untuk mempercepat implementasi, terutama karena bekerja dengan perangkat yang terbatas. Namun, kode yang dihasilkan AI tetap perlu diperiksa dan bukan sesuatu yang langsung saya terima begitu saja.
+
+Saya memeriksa struktur dan modularitas kode, kecocokan versi dependency dan framework, autentikasi, batas akses data, serta perilaku aplikasi. Saya juga tetap mengerjakan dan mengubah kode secara langsung ketika itu menjadi pilihan yang lebih tepat.
+
+Hal yang saya prioritaskan:
+
+- Memahami masalah dan model data sebelum menambah fitur.
+- Memisahkan tanggung jawab agar kode lebih mudah dirawat.
+- Memperlakukan autentikasi, hak akses, dan batas data antarorganisasi sebagai kebutuhan utama.
+- Memverifikasi perubahan, bukan menganggap build yang berhasil berarti semuanya sudah benar.
+- Menjelaskan dengan jujur bagian yang sudah dibuat, diuji, dan masih perlu dikerjakan.
 
 ## Pekerjaan dan kolaborasi
 
@@ -73,13 +94,10 @@ Saya terbuka untuk **pekerjaan sebagai full-stack developer** maupun **proyek fr
 
 Saya bisa membantu mengembangkan atau memperbaiki dashboard, panel administrasi, alur penjualan, aplikasi internal, API, dan aplikasi web berbasis database.
 
-Kalau kamu punya kebutuhan di bidang tersebut, silakan hubungi saya. Saya juga terbuka untuk diskusi teknis, code review, dan belajar dari developer lain.
-
 - [LinkedIn](https://www.linkedin.com/in/reza-iswandi-777092405/)
 - [Semua repository GitHub](https://github.com/RezaIswandi77?tab=repositories)
-
-Prefer English? [Read my profile in English](README.md).
+- [English profile](README.md)
 
 ---
 
-*Saya berusaha menuliskan status proyek dan hasil pengujian apa adanya. Build atau workflow yang berhasil tidak otomatis berarti semua fitur sudah selesai atau siap digunakan di produksi.*
+*Saya berusaha menampilkan kondisi proyek apa adanya. Build atau workflow CI yang berhasil adalah bukti yang berguna, tetapi tidak otomatis membuktikan seluruh fitur sudah lengkap atau siap produksi.*
