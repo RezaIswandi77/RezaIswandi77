@@ -2,10 +2,10 @@
   <img src="https://raw.githubusercontent.com/RezaIswandi77/RezaIswandi77/main/assets/stark-interface.svg" alt="Reza Iswandi — Engineering Interface" width="100%" />
 </p>
 
-<h3 align="center">Full-Stack Developer (Mid-to-Senior) · Aplikasi Bisnis · Backend Development</h3>
+<h3 align="center">Full-Stack Developer · Aplikasi Bisnis · Backend Development</h3>
 
 <p align="center">
-  Saya membangun aplikasi web dan mobile dengan perhatian pada hubungan antarbagian: struktur aplikasi, API, model data, kontrol akses, dan alur yang digunakan pengguna. Saya berusaha menjaga kode tetap mudah dipahami dan dirawat ketika proyek berkembang, bukan hanya mengejar demo yang cepat berjalan.
+  Saya bekerja di berbagai lapisan aplikasi, mulai dari merancang model data dan batas API hingga membangun alur yang digunakan pengguna. Keputusan teknis saya tempatkan dalam konteks kebutuhan produk: menjaga tanggung jawab tiap bagian tetap jelas, mengatur hak akses, memperhitungkan kondisi gagal, dan memastikan codebase tetap dapat dikembangkan ketika kebutuhan berubah.
 </p>
 
 <p align="center">
@@ -32,7 +32,7 @@
 ## Proyek Pilihan
 
 ### [Nexus Business Intelligence](https://github.com/RezaIswandi77/nexus-business-intelligence)
-Platform operasional bisnis yang dibangun untuk menjawab kebutuhan praktis: menghubungkan prospek, deal, tindak lanjut, dan akses tim agar tidak tersebar di berbagai alat terpisah.
+Platform operasional bisnis dengan alur terhubung untuk mengelola prospek, deal, tindak lanjut, dan akses tim. Implementasi memprioritaskan batas data antarorganisasi dan model data yang konsisten sebelum diperluas ke kebutuhan operasional agensi yang lebih luas.
 
 - **Fokus engineering:** Data yang dibatasi per organisasi, autentikasi, Row Level Security, visibilitas pipeline, dan audit event
 - **Teknologi:** Next.js, React, TypeScript, Supabase, PostgreSQL
@@ -40,7 +40,7 @@ Platform operasional bisnis yang dibangun untuk menjawab kebutuhan praktis: meng
 - *Status: Masih dalam pengembangan aktif; belum dinyatakan siap produksi.*
 
 ### [Pocket Dev Studio](https://github.com/RezaIswandi77/pocket-dev-studio)
-Workspace pengembangan Android yang mengeksplorasi alur kerja berbantuan AI dengan kontrol pengguna: mengelola berkas proyek lokal, memeriksa source code, dan meninjau perubahan yang diusulkan AI sebelum menerapkannya.
+Workspace pengembangan Android dengan alur kerja berbantuan AI yang dapat ditinjau. Pengelolaan berkas proyek lokal, pemeriksaan source code, dan usulan perubahan kode ditempatkan dalam satu alur, sementara keputusan untuk menerapkan perubahan tetap berada di tangan pengguna.
 
 - **Fokus engineering:** Antarmuka Android native, pengelolaan proyek lokal, dan peninjauan manusia terhadap perubahan dari AI
 - **Teknologi:** Kotlin, Jetpack Compose, Android SDK
@@ -66,4 +66,4 @@ TypeScript dan JavaScript adalah bahasa utama yang saya gunakan. React dan Next.
 
 ## Pekerjaan dan kolaborasi
 
-Terbuka untuk pekerjaan full-stack dan proyek freelance yang melibatkan aplikasi bisnis, sistem internal, dashboard, API, serta produk berbasis database. Saya tertarik pada proyek yang membutuhkan struktur aplikasi dan kemudahan pemeliharaan jangka panjang, bukan hanya penyelesaian fitur.
+Saya menerima pekerjaan full-stack untuk aplikasi bisnis, sistem internal, dashboard, API, dan produk berbasis data. Kontribusi saya tidak terbatas pada implementasi fitur: saya juga terlibat dalam memperjelas kebutuhan, menentukan batas antarkomponen, mengevaluasi trade-off teknis, dan menjaga agar hasil pengembangan tetap mudah dirawat.
