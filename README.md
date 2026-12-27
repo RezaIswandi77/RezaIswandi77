@@ -2,10 +2,10 @@
   <img src="https://raw.githubusercontent.com/RezaIswandi77/RezaIswandi77/main/assets/stark-interface.svg" alt="Reza Iswandi — Engineering Interface" width="100%" />
 </p>
 
-<h3 align="center">Mid-to-Senior Full-Stack Developer · Business Applications · Backend Development</h3>
+<h3 align="center">Full-Stack Developer · Business Applications · Backend Development</h3>
 
 <p align="center">
-  I build web and mobile applications, with a focus on how the pieces fit together: application structure, APIs, data models, access control, and the user-facing workflow. I care about keeping code understandable and maintainable as a project grows, rather than optimizing only for the first working demo.
+  I work across the application stack, from shaping data models and API boundaries to implementing user-facing workflows. My approach is to make technical decisions in the context of the product: keeping responsibilities clear, access controlled, failure cases considered, and the codebase maintainable as requirements evolve.
 </p>
 
 <p align="center">
@@ -32,7 +32,7 @@
 ## Selected Projects
 
 ### [Nexus Business Intelligence](https://github.com/RezaIswandi77/nexus-business-intelligence)
-A business operations platform taking shape around a practical problem: keeping leads, deals, follow-ups, and team access connected instead of scattered across separate tools.
+A business operations platform centered on a connected workflow for leads, deals, follow-ups, and team access. The implementation prioritizes organization boundaries and a reliable data model before expanding into broader agency operations.
 
 - **Engineering focus:** Organization-scoped data, authentication, Row Level Security, pipeline visibility, and audit events
 - **Stack:** Next.js, React, TypeScript, Supabase, PostgreSQL
@@ -40,7 +40,7 @@ A business operations platform taking shape around a practical problem: keeping 
 - *Status: Active development; not presented as production-ready.*
 
 ### [Pocket Dev Studio](https://github.com/RezaIswandi77/pocket-dev-studio)
-An Android development workspace exploring a controlled AI-assisted workflow: work with local project files, inspect source code, and review proposed changes before applying them.
+An Android development workspace designed around a reviewable AI-assisted workflow. It brings local project files, source inspection, and proposed code changes into one place while keeping the user in control of what gets applied.
 
 - **Engineering focus:** Native Android interface, local project handling, and human review of AI-generated changes
 - **Stack:** Kotlin, Jetpack Compose, Android SDK
@@ -66,4 +66,4 @@ TypeScript and JavaScript are my primary languages. React and Next.js are regula
 
 ## Work and collaboration
 
-Available for full-stack development and freelance projects involving business applications, internal tools, dashboards, APIs, and database-backed products. I’m particularly interested in work where application structure and long-term maintainability matter alongside delivery.
+I take on full-stack work involving business applications, internal systems, dashboards, APIs, and data-backed products. I’m most effective when I can contribute beyond individual feature implementation: clarifying requirements, defining interfaces between components, evaluating trade-offs, and keeping delivery maintainable.
