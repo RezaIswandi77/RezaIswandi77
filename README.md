@@ -31,27 +31,33 @@
 
 ## Selected Projects
 
+### [Pocket Dev Studio](https://github.com/RezaIswandi77/pocket-dev-studio)
+An Android development workspace built around an AI-assisted workflow that keeps code changes reviewable. It brings local project files, source inspection, and proposed edits into one place without taking the final decision away from the developer.
+
+- **Engineering focus:** Native Android interface, local project handling, and reviewable AI-generated changes
+- **Stack:** Kotlin, Jetpack Compose, Android SDK
+- **Explore:** [Documentation](https://github.com/RezaIswandi77/pocket-dev-studio/tree/main/docs) · [Source code](https://github.com/RezaIswandi77/pocket-dev-studio)
+
+### [Galaxy Engine](https://github.com/RezaIswandi77/galaxy-engine)
+An Android app for generating and exploring procedural 3D galaxy scenes. Scene shape, particle density, and visual parameters can be adjusted on-device. The output is an artistic visualization, not a physical simulation of galactic evolution.
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/RezaIswandi77/galaxy-engine/main/assets/screenshots/Screenshot_2026-12-27-12-16-43-33_70cd7e485c2bee4442cd3c096e8cbb68.jpg" alt="Galaxy Engine spiral galaxy scene and studio controls" width="31%" />
+  <img src="https://raw.githubusercontent.com/RezaIswandi77/galaxy-engine/main/assets/screenshots/Screenshot_2026-12-27-12-17-20-76_70cd7e485c2bee4442cd3c096e8cbb68.jpg" alt="Galaxy Engine alternate morphology and particle settings" width="31%" />
+</p>
+
+- **Engineering focus:** Procedural generation, interactive 3D rendering, camera controls, and offline project storage
+- **Stack:** TypeScript, React Native, Expo, Three.js, React Three Fiber
+- **Explore:** [Source code](https://github.com/RezaIswandi77/galaxy-engine) · [Screenshots](https://github.com/RezaIswandi77/galaxy-engine/tree/main/assets/screenshots) · [Android builds](https://github.com/RezaIswandi77/galaxy-engine/actions/workflows/android-apk.yml)
+- *Status: Engineering alpha; recent interaction changes still need broader physical-device validation.*
+
 ### [Nexus Business Intelligence](https://github.com/RezaIswandi77/nexus-business-intelligence)
-A business operations platform centered on a connected workflow for leads, deals, follow-ups, and team access. The implementation prioritizes organization boundaries and a reliable data model before expanding into broader agency operations.
+A business operations platform connecting leads, deals, follow-ups, and team access. The current work focuses on getting organization boundaries and the underlying data model right before expanding into broader agency workflows.
 
 - **Engineering focus:** Organization-scoped data, authentication, Row Level Security, pipeline visibility, and audit events
 - **Stack:** Next.js, React, TypeScript, Supabase, PostgreSQL
 - **Explore:** [Architecture](https://github.com/RezaIswandi77/nexus-business-intelligence/blob/main/docs/ARCHITECTURE.md) · [Source code](https://github.com/RezaIswandi77/nexus-business-intelligence)
 - *Status: Active development; not presented as production-ready.*
-
-### [Pocket Dev Studio](https://github.com/RezaIswandi77/pocket-dev-studio)
-An Android development workspace designed around a reviewable AI-assisted workflow. It brings local project files, source inspection, and proposed code changes into one place while keeping the user in control of what gets applied.
-
-- **Engineering focus:** Native Android interface, local project handling, and human review of AI-generated changes
-- **Stack:** Kotlin, Jetpack Compose, Android SDK
-- **Explore:** [Documentation](https://github.com/RezaIswandi77/pocket-dev-studio/tree/main/docs) · [Source code](https://github.com/RezaIswandi77/pocket-dev-studio)
-
-### [Galaxy Engine](https://github.com/RezaIswandi77/galaxy-engine)
-An Android application for creating procedural 3D galaxy scenes, with an emphasis on visual exploration and adjustable scene parameters—not a physical simulation of galactic evolution.
-
-- **Engineering focus:** Interactive 3D rendering and procedural visual generation
-- **Stack:** TypeScript, React Native, Expo, Three.js, React Three Fiber
-- **Explore:** [Source code](https://github.com/RezaIswandi77/galaxy-engine) · [Android builds](https://github.com/RezaIswandi77/galaxy-engine/actions/workflows/android-apk.yml)
 
 ---
 
