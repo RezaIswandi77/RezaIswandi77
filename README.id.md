@@ -2,74 +2,89 @@
   <img src="https://raw.githubusercontent.com/RezaIswandi77/RezaIswandi77/main/assets/stark-interface.svg" alt="Reza Iswandi — Engineering Interface" width="100%" />
 </p>
 
-<h3 align="center">Full-Stack Developer · Aplikasi Bisnis · Backend Development</h3>
+<h3 align="center">Full-Stack Developer · Aplikasi Bisnis · Sistem Backend</h3>
 
 <p align="center">
-  Saya bekerja di berbagai lapisan aplikasi, mulai dari merancang model data dan batas API hingga membangun alur yang digunakan pengguna. Keputusan teknis saya tempatkan dalam konteks kebutuhan produk: menjaga tanggung jawab tiap bagian tetap jelas, mengatur hak akses, memperhitungkan kondisi gagal, dan memastikan codebase tetap dapat dikembangkan ketika kebutuhan berubah.
+  Saya membangun aplikasi full-stack dan sistem bisnis dengan fokus pada arsitektur backend, integritas data, alur kerja yang aman, serta pengembangan produk yang mudah dipelihara.
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/reza-iswandi-777092405/"><img src="https://img.shields.io/badge/LINKEDIN-0B1724?style=for-the-badge&logo=linkedin&logoColor=7DF9FF" alt="LinkedIn" /></a>
-  <a href="https://github.com/RezaIswandi77?tab=repositories"><img src="https://img.shields.io/badge/REPOSITORIES-0B1724?style=for-the-badge&logo=github&logoColor=7DF9FF" alt="GitHub repositories" /></a>
-  <a href="README.md"><img src="https://img.shields.io/badge/ENGLISH-0B1724?style=for-the-badge&logo=googletranslate&logoColor=F4B65F" alt="English" /></a>
-</p>
-
-<p align="center">
-  <strong>SPESIALISASI BAHASA</strong><br />
-  <img src="https://img.shields.io/badge/TYPESCRIPT-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/JAVASCRIPT-F7DF1E?style=for-the-badge&logo=javascript&logoColor=111111" alt="JavaScript" />
-</p>
-
-<p align="center">
-  <a href="https://github.com/RezaIswandi77/nexus-business-intelligence/actions/workflows/quality.yml"><img src="https://github.com/RezaIswandi77/nexus-business-intelligence/actions/workflows/quality.yml/badge.svg" alt="Nexus quality checks" /></a>
-  <a href="https://github.com/RezaIswandi77/pocket-dev-studio/actions/workflows/android.yml"><img src="https://github.com/RezaIswandi77/pocket-dev-studio/actions/workflows/android.yml/badge.svg" alt="Pocket Dev Studio Android build" /></a>
-  <a href="https://github.com/RezaIswandi77/galaxy-engine/actions/workflows/quality.yml"><img src="https://github.com/RezaIswandi77/galaxy-engine/actions/workflows/quality.yml/badge.svg" alt="Galaxy Engine quality checks" /></a>
-  <a href="https://github.com/RezaIswandi77/galaxy-engine/actions/workflows/android-apk.yml"><img src="https://github.com/RezaIswandi77/galaxy-engine/actions/workflows/android-apk.yml/badge.svg" alt="Galaxy Engine Android distribution" /></a>
+  <a href="https://www.linkedin.com/in/reza-iswandi-777092405/">LinkedIn</a>
+  ·
+  <a href="https://github.com/RezaIswandi77?tab=repositories">Repositori</a>
+  ·
+  <a href="README.md">English</a>
 </p>
 
 ---
 
-## Proyek Pilihan
+## Proyek unggulan
+
+### [SETTLE — Payment Reconciliation & Discrepancy Investigation](https://github.com/RezaIswandi77/SETTLE)
+
+Aplikasi rekonsiliasi full-stack untuk mengimpor laporan transaksi POS dan Xendit, memvalidasi serta menyiapkan data, mencocokkan pembayaran menggunakan aturan deterministik, menyelidiki selisih, dan menghasilkan laporan yang dapat ditelusuri.
+
+- **Fokus engineering:** Pemrosesan CSV, pemetaan data eksplisit, pengelolaan nominal uang tanpa kesalahan floating-point, impor idempoten, pencocokan deterministik, otorisasi berbasis workspace, dan riwayat audit.
+- **Teknologi:** React, TypeScript, Vite, Node.js, Express, PostgreSQL, Prisma, Zod, Playwright.
+- **Pendekatan kualitas:** Unit dan integration test, browser E2E, simulasi migrasi database, pemeriksaan tipe, production build, dan validasi CI.
+- **Status:** Engineering MVP dengan environment deployment yang sedang melalui validasi end-to-end. Belum diklaim sebagai sistem akuntansi tersertifikasi atau layanan produksi yang telah divalidasi oleh merchant.
+- **Jelajahi:** [Arsitektur](https://github.com/RezaIswandi77/SETTLE/blob/main/docs/ARCHITECTURE.md) · [Pengujian](https://github.com/RezaIswandi77/SETTLE/blob/main/docs/TESTING.md) · [Keamanan](https://github.com/RezaIswandi77/SETTLE/blob/main/docs/SECURITY.md) · [Kesiapan deployment](https://github.com/RezaIswandi77/SETTLE/blob/main/docs/deployment.md)
+
+## Proyek lainnya
 
 ### [Pocket Dev Studio](https://github.com/RezaIswandi77/pocket-dev-studio)
-Workspace pengembangan Android dengan alur kerja berbantuan AI yang menjaga perubahan kode tetap bisa ditinjau. Berkas proyek lokal, pemeriksaan source code, dan usulan perubahan ditempatkan dalam satu alur, sementara keputusan akhir untuk menerapkan perubahan tetap berada di tangan developer.
 
-- **Fokus engineering:** Antarmuka Android native, pengelolaan proyek lokal, dan peninjauan perubahan kode dari AI
-- **Teknologi:** Kotlin, Jetpack Compose, Android SDK
-- **Jelajahi:** [Dokumentasi](https://github.com/RezaIswandi77/pocket-dev-studio/tree/main/docs) · [Kode sumber](https://github.com/RezaIswandi77/pocket-dev-studio)
+Workspace pengembangan Android native untuk mengelola proyek lokal, memeriksa source code, dan meninjau perubahan yang diusulkan AI sebelum diterapkan.
 
-### [Galaxy Engine](https://github.com/RezaIswandi77/galaxy-engine)
-Aplikasi Android untuk membuat dan menjelajahi scene galaksi 3D secara prosedural. Bentuk galaksi, kepadatan partikel, dan parameter visual dapat diatur langsung di perangkat. Hasilnya merupakan visualisasi artistik, bukan simulasi fisika evolusi galaksi.
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/RezaIswandi77/galaxy-engine/main/assets/screenshots/Screenshot_2026-12-27-12-16-43-33_70cd7e485c2bee4442cd3c096e8cbb68.jpg" alt="Scene galaksi spiral dan kontrol studio Galaxy Engine" width="31%" />
-  <img src="https://raw.githubusercontent.com/RezaIswandi77/galaxy-engine/main/assets/screenshots/Screenshot_2026-12-27-12-17-20-76_70cd7e485c2bee4442cd3c096e8cbb68.jpg" alt="Variasi morfologi dan pengaturan partikel Galaxy Engine" width="31%" />
-</p>
-
-- **Fokus engineering:** Procedural generation, rendering 3D interaktif, kontrol kamera, dan penyimpanan proyek offline
-- **Teknologi:** TypeScript, React Native, Expo, Three.js, React Three Fiber
-- **Jelajahi:** [Kode sumber](https://github.com/RezaIswandi77/galaxy-engine) · [Screenshot](https://github.com/RezaIswandi77/galaxy-engine/tree/main/assets/screenshots) · [Build Android](https://github.com/RezaIswandi77/galaxy-engine/actions/workflows/android-apk.yml)
-- *Status: Engineering alpha; perubahan interaksi terbaru masih memerlukan validasi lebih luas pada perangkat fisik.*
+- **Fokus engineering:** Pengelolaan proyek lokal, pemeriksaan source code, alur kerja berbantuan AI, dan penerapan perubahan dengan tinjauan developer.
+- **Teknologi:** Kotlin, Jetpack Compose, Android SDK.
+- **Status:** Dalam pengembangan aktif.
+- **Jelajahi:** [Arsitektur](https://github.com/RezaIswandi77/pocket-dev-studio/blob/main/docs/ARCHITECTURE.md) · [Keputusan engineering](https://github.com/RezaIswandi77/pocket-dev-studio/tree/main/docs/decisions)
 
 ### [Nexus Business Intelligence](https://github.com/RezaIswandi77/nexus-business-intelligence)
-Platform operasional bisnis yang menghubungkan pengelolaan prospek, deal, tindak lanjut, dan akses tim. Fokus pengembangan saat ini adalah memastikan batas data antarorganisasi dan model data berjalan dengan benar sebelum memperluas alur operasional agensi.
 
-- **Fokus engineering:** Data per organisasi, autentikasi, Row Level Security, visibilitas pipeline, dan audit event
-- **Teknologi:** Next.js, React, TypeScript, Supabase, PostgreSQL
-- **Jelajahi:** [Arsitektur](https://github.com/RezaIswandi77/nexus-business-intelligence/blob/main/docs/ARCHITECTURE.md) · [Kode sumber](https://github.com/RezaIswandi77/nexus-business-intelligence)
-- *Status: Masih dalam pengembangan aktif; belum dinyatakan siap produksi.*
+Platform operasional bisnis multi-tenant yang dikembangkan untuk mendukung alur kerja agensi, fondasi CRM, akses tim, dan visibilitas operasional.
 
----
+- **Fokus engineering:** Data terisolasi per organisasi, autentikasi, PostgreSQL Row Level Security, role-based access, dan audit event.
+- **Teknologi:** Next.js, React, TypeScript, Supabase, PostgreSQL.
+- **Status:** Dalam pengembangan aktif; belum dinyatakan siap produksi.
+- **Jelajahi:** [Arsitektur](https://github.com/RezaIswandi77/nexus-business-intelligence/blob/main/docs/ARCHITECTURE.md) · [Roadmap engineering](https://github.com/RezaIswandi77/nexus-business-intelligence/blob/main/docs/ENGINEERING_ROADMAP.md)
+
+### [Galaxy Engine](https://github.com/RezaIswandi77/galaxy-engine)
+
+Aplikasi Android untuk membuat dan menjelajahi visualisasi galaksi 3D prosedural dengan parameter visual yang dapat diatur dan konfigurasi lokal.
+
+- **Fokus engineering:** Procedural generation, rendering 3D interaktif, state aplikasi, dan penyimpanan lokal.
+- **Teknologi:** TypeScript, React Native, Expo, Three.js, React Three Fiber.
+- **Status:** Engineering alpha; masih memerlukan validasi lebih luas pada perangkat fisik.
+- **Jelajahi:** [Kode sumber](https://github.com/RezaIswandi77/galaxy-engine) · [Screenshot](https://github.com/RezaIswandi77/galaxy-engine/tree/main/assets/screenshots)
+
+## Fokus engineering
+
+- **Aplikasi bisnis:** Alur operasional, dashboard, dan produk berbasis data.
+- **Sistem backend:** REST API, batas layanan, autentikasi, otorisasi, dan integrasi.
+- **Data:** Pemodelan relasional, PostgreSQL, Prisma, Supabase, dan integritas data.
+- **Pengembangan full-stack:** Menghubungkan antarmuka, logika bisnis, API, dan penyimpanan data.
+- **Kualitas software:** Desain modular, validasi input, penanganan error yang terprediksi, automated testing, dan maintainability.
 
 ## Teknologi
 
-- **Bahasa:** TypeScript, JavaScript
+- **Bahasa:** TypeScript, JavaScript, Kotlin
 - **Web dan mobile:** React, Next.js, React Native, Jetpack Compose
-- **Backend dan data:** Node.js, REST API, Prisma, PostgreSQL, Supabase
-- **Tools:** Git, GitHub Actions
+- **Backend dan API:** Node.js, Express, REST API
+- **Data:** PostgreSQL, Prisma, Supabase
+- **Engineering tools:** Git, GitHub Actions, Playwright
 
-TypeScript dan JavaScript adalah bahasa utama yang saya gunakan. React dan Next.js cukup rutin digunakan dalam pengembangan web; teknologi lainnya dicantumkan berdasarkan penggunaannya di proyek-proyek di atas, dengan tingkat pengalaman yang berbeda-beda.
+Teknologi digunakan sesuai kebutuhan tiap produk dan proyek. Repositori menjadi bukti paling relevan untuk melihat implementasi dan status pengembangannya.
+
+## Pendekatan engineering
+
+Saya memulai dengan memahami masalah dan batasannya, kemudian menetapkan tanggung jawab serta kontrak yang jelas antarkomponen. Prioritas saya adalah integritas data, batas otorisasi yang aman, aturan domain yang eksplisit, perilaku yang dapat diuji, serta trade-off teknis yang terdokumentasi.
+
+Saya lebih memilih desain sederhana yang menyelesaikan kebutuhan nyata daripada abstraksi berlebihan atau kompleksitas yang hanya didorong oleh pilihan teknologi.
 
 ## Pekerjaan dan kolaborasi
 
-Saya menerima pekerjaan full-stack untuk aplikasi bisnis, sistem internal, dashboard, API, dan produk berbasis data. Kontribusi saya tidak terbatas pada implementasi fitur: saya juga terlibat dalam memperjelas kebutuhan, menentukan batas antarkomponen, mengevaluasi trade-off teknis, dan menjaga agar hasil pengembangan tetap mudah dirawat.
+Saya terbuka untuk pekerjaan full-stack yang mencakup aplikasi bisnis, sistem internal, dashboard, API, dan produk berbasis data. Saya juga terbuka berkontribusi dalam tim software dan berkolaborasi dengan bisnis yang menghargai implementasi yang matang serta sistem yang mudah dipelihara.
+
+**Kontak:** [Hubungi saya melalui LinkedIn](https://www.linkedin.com/in/reza-iswandi-777092405/).
