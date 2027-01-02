@@ -5,7 +5,7 @@
 <h3 align="center">Full-Stack Developer · Aplikasi Bisnis</h3>
 
 <p align="center">
-  Mengembangkan aplikasi web dan Android menggunakan TypeScript, React, Node.js, dan Kotlin.
+  Saya mengerjakan aplikasi web dan proyek Android. Sebagian besar pekerjaan saya menggunakan TypeScript, React, dan Node.js; saya juga mengembangkan aplikasi Android native dengan Kotlin.
 </p>
 
 <p align="center">
@@ -18,16 +18,17 @@
 
 ---
 
-## Proyek pilihan
+## Proyek
 
 ### [SETTLE](https://github.com/RezaIswandi77/SETTLE)
-Aplikasi rekonsiliasi transaksi untuk mengimpor data POS dan Xendit, memvalidasi catatan transaksi, mencocokkan pembayaran, dan menyelidiki selisih.
 
-**Teknologi:** React, TypeScript, Node.js, Express, PostgreSQL, Prisma.
+Aplikasi rekonsiliasi transaksi yang mengimpor data POS dan Xendit, memvalidasi catatan transaksi, mencocokkan pembayaran, dan membantu menyelidiki selisih.
 
-**Status:** Engineering MVP yang telah di-deploy dan diuji secara manual menggunakan sampel CSV. Kompatibilitas dengan ekspor merchant nyata dan kesiapan operasional belum dipastikan.
+React · TypeScript · Node.js · Express · PostgreSQL · Prisma
 
-[Demo langsung](https://settle-two-eta.vercel.app) · [Repositori](https://github.com/RezaIswandi77/SETTLE) · [Arsitektur](https://github.com/RezaIswandi77/SETTLE/blob/main/docs/ARCHITECTURE.md) · [Pengujian](https://github.com/RezaIswandi77/SETTLE/blob/main/docs/TESTING.md)
+MVP telah di-deploy dan diuji secara manual menggunakan sampel CSV. Kompatibilitas dengan ekspor merchant nyata dan kesiapan operasional masih belum terverifikasi.
+
+[Demo langsung](https://settle-two-eta.vercel.app) · [Arsitektur](https://github.com/RezaIswandi77/SETTLE/blob/main/docs/ARCHITECTURE.md) · [Pengujian](https://github.com/RezaIswandi77/SETTLE/blob/main/docs/TESTING.md)
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/RezaIswandi77/SETTLE/main/screenshots/Screenshot_2027-01-03-02-17-53-94.jpg" alt="Screenshot aplikasi SETTLE 1" width="32%" />
@@ -36,28 +37,26 @@ Aplikasi rekonsiliasi transaksi untuk mengimpor data POS dan Xendit, memvalidasi
 </p>
 
 ### [Pocket Dev Studio](https://github.com/RezaIswandi77/pocket-dev-studio)
-Workspace Android native untuk mengelola proyek lokal, memeriksa file source code, dan meninjau usulan perubahan kode dari AI sebelum diterapkan.
 
-**Teknologi:** Kotlin, Jetpack Compose.  
-**Status:** Dalam pengembangan.
+Workspace Android native untuk mengedit proyek lokal dan memeriksa file source code. Aplikasi ini juga dapat menyiapkan usulan perubahan kode berbantuan AI untuk ditinjau sebelum diterapkan.
+
+Kotlin · Jetpack Compose · Dalam pengembangan
+
+### [Nexus Business Intelligence](https://github.com/RezaIswandi77/nexus-business-intelligence)
+
+Platform operasional bisnis dengan fitur CRM, manajemen tim, dan fondasi awal pengelolaan proyek.
+
+Next.js · React · TypeScript · Supabase · PostgreSQL · Dalam pengembangan
 
 ### [Galaxy Engine](https://github.com/RezaIswandi77/galaxy-engine)
+
 Aplikasi Android untuk membuat dan menjelajahi visualisasi galaksi 3D prosedural.
 
-**Teknologi:** TypeScript, React Native, Expo, Three.js, React Three Fiber.  
-**Status:** Engineering alpha; masih memerlukan pengujian lebih lanjut pada perangkat fisik.
+TypeScript · React Native · Expo · Three.js · React Three Fiber
+
+Engineering alpha; masih memerlukan pengujian lebih lanjut pada perangkat fisik.
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/RezaIswandi77/galaxy-engine/main/assets/screenshots/Screenshot_2026-12-27-12-16-43-33_70cd7e485c2bee4442cd3c096e8cbb68.jpg" alt="Galaxy Engine — visualisasi galaksi prosedural" width="48%" />
   <img src="https://raw.githubusercontent.com/RezaIswandi77/galaxy-engine/main/assets/screenshots/Screenshot_2026-12-27-12-17-20-76_70cd7e485c2bee4442cd3c096e8cbb68.jpg" alt="Galaxy Engine — tampilan galaksi 3D interaktif" width="48%" />
 </p>
-
-### [Nexus Business Intelligence](https://github.com/RezaIswandi77/nexus-business-intelligence)
-Platform operasional bisnis dengan fitur CRM, manajemen tim, dan fondasi awal pengelolaan proyek.
-
-**Teknologi:** Next.js, React, TypeScript, Supabase, PostgreSQL.  
-**Status:** Dalam pengembangan; belum siap produksi.
-
-## Kontak
-
-[LinkedIn](https://www.linkedin.com/in/reza-iswandi-777092405/) · [Repositori GitHub](https://github.com/RezaIswandi77?tab=repositories)
