@@ -74,6 +74,11 @@ Aplikasi Android untuk membuat dan menjelajahi visualisasi galaksi 3D prosedural
 - **Status:** Engineering alpha; masih memerlukan validasi lebih luas pada perangkat fisik.
 - **Jelajahi:** [Kode sumber](https://github.com/RezaIswandi77/galaxy-engine) · [Screenshot](https://github.com/RezaIswandi77/galaxy-engine/tree/main/assets/screenshots)
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/RezaIswandi77/galaxy-engine/main/assets/screenshots/Screenshot_2026-12-27-12-16-43-33_70cd7e485c2bee4442cd3c096e8cbb68.jpg" alt="Galaxy Engine — visualisasi galaksi prosedural" width="48%" />
+  <img src="https://raw.githubusercontent.com/RezaIswandi77/galaxy-engine/main/assets/screenshots/Screenshot_2026-12-27-12-17-20-76_70cd7e485c2bee4442cd3c096e8cbb68.jpg" alt="Galaxy Engine — tampilan galaksi 3D interaktif" width="48%" />
+</p>
+
 ## Fokus engineering
 
 - **Aplikasi bisnis:** Alur operasional, dashboard, dan produk berbasis data.
