@@ -30,6 +30,21 @@ A full-stack reconciliation application for importing POS and Xendit transaction
 - **Status:** Engineering MVP with a deployed environment undergoing end-to-end validation. Not yet presented as a certified accounting system or a merchant-validated production service.
 - **Explore:** [Architecture](https://github.com/RezaIswandi77/SETTLE/blob/main/docs/ARCHITECTURE.md) · [Testing](https://github.com/RezaIswandi77/SETTLE/blob/main/docs/TESTING.md) · [Security](https://github.com/RezaIswandi77/SETTLE/blob/main/docs/SECURITY.md) · [Deployment readiness](https://github.com/RezaIswandi77/SETTLE/blob/main/docs/deployment.md)
 
+<p align="center">
+  <a href="https://settle-two-eta.vercel.app"><strong>Live demo</strong></a>
+  ·
+  <a href="https://github.com/RezaIswandi77/SETTLE">Repository</a>
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/RezaIswandi77/SETTLE/main/screenshots/Screenshot_2027-01-03-02-17-53-94.jpg" alt="SETTLE application screenshot 1" width="32%" />
+  <img src="https://raw.githubusercontent.com/RezaIswandi77/SETTLE/main/screenshots/Screenshot_2027-01-03-02-31-54-81.jpg" alt="SETTLE application screenshot 2" width="32%" />
+  <img src="https://raw.githubusercontent.com/RezaIswandi77/SETTLE/main/screenshots/Screenshot_2027-01-03-02-45-48-17.jpg" alt="SETTLE application screenshot 3" width="32%" />
+</p>
+
+<sub>Deployed engineering MVP shown with sample CSV data; real merchant compatibility and full operational readiness are not implied.</sub>
+
+
 ## Selected projects
 
 ### [Pocket Dev Studio](https://github.com/RezaIswandi77/pocket-dev-studio)
