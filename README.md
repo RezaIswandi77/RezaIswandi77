@@ -5,7 +5,7 @@
 <h3 align="center">Full-Stack Developer · Business Applications · Backend Systems</h3>
 
 <p align="center">
-  I build data-backed applications and business workflows across the web and mobile stack. My work spans application structure, API integration, database design, access control, and user-facing features, with an emphasis on clear boundaries, reliable behavior, and maintainable implementation.
+  I build full-stack applications and business systems, with a focus on backend architecture, data integrity, secure workflows, and maintainable product development.
 </p>
 
 <p align="center">
@@ -18,71 +18,70 @@
 
 ---
 
-## Engineering focus
+## Featured project
 
-- **Business applications:** operational workflows, dashboards, CRM foundations, and data-backed products.
-- **Backend development:** REST APIs, service boundaries, authentication, authorization, and integration workflows.
-- **Data and persistence:** relational data modeling, PostgreSQL, Prisma, Supabase, and database-level access control.
-- **Full-stack delivery:** connecting application interfaces, business logic, APIs, and persistent data.
-- **Maintainability:** modular responsibilities, explicit validation, failure handling, and testable boundaries.
+### [SETTLE — Payment Reconciliation & Discrepancy Investigation](https://github.com/RezaIswandi77/SETTLE)
+
+A full-stack reconciliation application for importing POS and Xendit transaction exports, validating and staging records, matching eligible payments through deterministic rules, investigating discrepancies, and producing traceable reports.
+
+- **Engineering focus:** CSV ingestion, explicit data mapping, decimal-safe money handling, idempotent imports, deterministic matching, workspace-scoped authorization, and audit history.
+- **Stack:** React, TypeScript, Vite, Node.js, Express, PostgreSQL, Prisma, Zod, Playwright.
+- **Quality approach:** Unit and integration tests, browser E2E, migration rehearsals, type checking, production builds, and CI validation.
+- **Status:** Engineering MVP with a deployed environment undergoing end-to-end validation. Not yet presented as a certified accounting system or a merchant-validated production service.
+- **Explore:** [Architecture](https://github.com/RezaIswandi77/SETTLE/blob/main/docs/ARCHITECTURE.md) · [Testing](https://github.com/RezaIswandi77/SETTLE/blob/main/docs/TESTING.md) · [Security](https://github.com/RezaIswandi77/SETTLE/blob/main/docs/SECURITY.md) · [Deployment readiness](https://github.com/RezaIswandi77/SETTLE/blob/main/docs/deployment.md)
 
 ## Selected projects
 
 ### [Pocket Dev Studio](https://github.com/RezaIswandi77/pocket-dev-studio)
 
-A native Android development workspace for editing local projects, inspecting source code, and reviewing AI-proposed changes before applying them.
+A native Android development workspace for managing local projects, inspecting source code, and reviewing AI-proposed changes before applying them.
 
-- **Engineering focus:** local project handling, bounded source inspection, AI-assisted workflows, and human-reviewed file changes.
+- **Engineering focus:** Local project handling, bounded source inspection, AI-assisted workflows, and human-reviewed file changes.
 - **Stack:** Kotlin, Jetpack Compose, Android SDK.
 - **Status:** Active development.
 - **Explore:** [Architecture](https://github.com/RezaIswandi77/pocket-dev-studio/blob/main/docs/ARCHITECTURE.md) · [Engineering decisions](https://github.com/RezaIswandi77/pocket-dev-studio/tree/main/docs/decisions)
 
 ### [Nexus Business Intelligence](https://github.com/RezaIswandi77/nexus-business-intelligence)
 
-A multi-tenant business operations platform being developed toward agency workflows, connecting CRM foundations, team access, and operational visibility.
+A multi-tenant business operations platform being developed around agency workflows, CRM foundations, team access, and operational visibility.
 
-- **Engineering focus:** organization-scoped data, authentication, PostgreSQL Row Level Security, role-based access, and audit events.
+- **Engineering focus:** Organization-scoped data, authentication, PostgreSQL Row Level Security, role-based access, and audit events.
 - **Stack:** Next.js, React, TypeScript, Supabase, PostgreSQL.
 - **Status:** Active development; production readiness has not been established.
 - **Explore:** [Architecture](https://github.com/RezaIswandi77/nexus-business-intelligence/blob/main/docs/ARCHITECTURE.md) · [Engineering roadmap](https://github.com/RezaIswandi77/nexus-business-intelligence/blob/main/docs/ENGINEERING_ROADMAP.md)
 
 ### [Galaxy Engine](https://github.com/RezaIswandi77/galaxy-engine)
 
-An offline-first Android application for generating and exploring procedural 3D galaxy-inspired scenes, with adjustable parameters and local configuration storage.
+An Android application for generating and exploring procedural 3D galaxy-inspired scenes, with adjustable visual parameters and local configuration.
 
-- **Engineering focus:** procedural generation, interactive 3D rendering, application state, and local persistence.
+- **Engineering focus:** Procedural generation, interactive 3D rendering, application state, and local persistence.
 - **Stack:** TypeScript, React Native, Expo, Three.js, React Three Fiber.
-- **Status:** Engineering alpha; recent interaction changes still require broader physical-device validation.
+- **Status:** Engineering alpha; broader physical-device validation is still required.
 - **Explore:** [Source code](https://github.com/RezaIswandi77/galaxy-engine) · [Screenshots](https://github.com/RezaIswandi77/galaxy-engine/tree/main/assets/screenshots)
 
-## Current engineering work
+## Engineering focus
 
-**[SETTLE](https://github.com/RezaIswandi77/SETTLE)** — An early-stage payment-data reconciliation project. Current design work includes a generic CSV import engine, POS mapping, and a Xendit transaction-report adapter. The public repository documentation is not yet complete, so this project is not presented as a finished implementation.
+- **Business applications:** Operational workflows, dashboards, and data-backed products.
+- **Backend systems:** REST APIs, service boundaries, authentication, authorization, and integrations.
+- **Data engineering:** Relational modeling, PostgreSQL, Prisma, Supabase, and data integrity.
+- **Full-stack delivery:** Connecting interfaces, business logic, APIs, and persistent data.
+- **Software quality:** Modular design, input validation, predictable error handling, automated testing, and maintainability.
 
 ## Technology
 
 - **Languages:** TypeScript, JavaScript, Kotlin
 - **Web and mobile:** React, Next.js, React Native, Jetpack Compose
-- **Backend and APIs:** Node.js, REST APIs
+- **Backend and APIs:** Node.js, Express, REST APIs
 - **Data:** PostgreSQL, Prisma, Supabase
-- **Engineering tools:** Git, GitHub Actions
+- **Engineering tools:** Git, GitHub Actions, Playwright
 
-TypeScript and JavaScript are my primary languages for application development. Other technologies are used across individual projects and should be evaluated in the context of each repository.
+I use technologies in the context of specific products and projects; the repositories provide the best evidence of implementation depth and current project status.
 
 ## Engineering approach
 
-I approach software development by first understanding the problem and its constraints, then defining clear responsibilities and interfaces between components.
+I start by understanding the problem and its constraints, then define clear responsibilities and contracts between components. I prioritize data integrity, secure authorization boundaries, explicit domain rules, testable behavior, and documented trade-offs.
 
-My priorities include:
-
-- Data integrity and explicit domain rules.
-- Secure authentication and authorization boundaries.
-- Input validation and predictable error handling.
-- Appropriate data structures and straightforward abstractions.
-- Automated tests for important behavior.
-- Documentation that explains decisions, constraints, and trade-offs.
-
-I prefer verifiable engineering decisions over unnecessary complexity or technology-driven design.
+I prefer straightforward designs that solve real requirements over unnecessary abstractions or technology-driven complexity.
 
 ## Work and collaboration
 
