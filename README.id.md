@@ -30,6 +30,21 @@ Aplikasi rekonsiliasi full-stack untuk mengimpor laporan transaksi POS dan Xendi
 - **Status:** Engineering MVP dengan environment deployment yang sedang melalui validasi end-to-end. Belum diklaim sebagai sistem akuntansi tersertifikasi atau layanan produksi yang telah divalidasi oleh merchant.
 - **Jelajahi:** [Arsitektur](https://github.com/RezaIswandi77/SETTLE/blob/main/docs/ARCHITECTURE.md) · [Pengujian](https://github.com/RezaIswandi77/SETTLE/blob/main/docs/TESTING.md) · [Keamanan](https://github.com/RezaIswandi77/SETTLE/blob/main/docs/SECURITY.md) · [Kesiapan deployment](https://github.com/RezaIswandi77/SETTLE/blob/main/docs/deployment.md)
 
+<p align="center">
+  <a href="https://settle-two-eta.vercel.app"><strong>Demo langsung</strong></a>
+  ·
+  <a href="https://github.com/RezaIswandi77/SETTLE">Repositori</a>
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/RezaIswandi77/SETTLE/main/screenshots/Screenshot_2027-01-03-02-17-53-94.jpg" alt="Screenshot aplikasi SETTLE 1" width="32%" />
+  <img src="https://raw.githubusercontent.com/RezaIswandi77/SETTLE/main/screenshots/Screenshot_2027-01-03-02-31-54-81.jpg" alt="Screenshot aplikasi SETTLE 2" width="32%" />
+  <img src="https://raw.githubusercontent.com/RezaIswandi77/SETTLE/main/screenshots/Screenshot_2027-01-03-02-45-48-17.jpg" alt="Screenshot aplikasi SETTLE 3" width="32%" />
+</p>
+
+<sub>Engineering MVP yang telah di-deploy dan diuji menggunakan sampel CSV; belum membuktikan kompatibilitas dengan ekspor merchant nyata atau kesiapan operasional penuh.</sub>
+
+
 ## Proyek lainnya
 
 ### [Pocket Dev Studio](https://github.com/RezaIswandi77/pocket-dev-studio)
